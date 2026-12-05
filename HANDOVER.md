@@ -4,6 +4,11 @@ Read this first if you are Claude (or anyone) picking this project up on another
 
 ## What this is
 
+**Live:** https://asanda-dunn.vercel.app (main link) · https://asandagwala.github.io/Professional_Website/ (GitHub Pages mirror, rebuilds automatically on every push to `main`).
+
+- **Vercel** project `asanda-dunn` is deployed from the CLI, not linked to GitHub. After changes, redeploy with `npx vercel deploy --prod --yes` from the repo root, logged in as her Vercel account. `.vercelignore` keeps HANDOVER.md and cv/cv-source.html off Vercel. Optional: connect the Vercel project to the GitHub repo in the Vercel dashboard so it deploys on every push too.
+- **GitHub Pages:** Settings → Pages → deploy from `main`, root. `.nojekyll` makes it serve files as they are.
+
 A personal website for **Asanda Dunn**, an IT business analyst and software engineer in Cape Town. It works as a professional CV with depth and personality. It is not a personal blog or vlog.
 
 - Repo: https://github.com/asandagwala/Professional_Website (branch `main`)
@@ -78,7 +83,6 @@ Then open http://localhost:8765. In Claude Code, `.claude/launch.json` (gitignor
 - Check visual changes at her screen size (about 1880×900) and on mobile.
 
 ## Open items / ideas
-- **Go live:** not deployed yet. GitHub Pages (Settings → Pages → deploy from `main`, root) would work as-is, since it is static. Vercel is the other option; she already uses it.
 - Ask whether she wants Healing Botanicals mentioned on the CV too (e.g. a one-line "Outside work" note).
 - ECBA™ is listed as "Enrolled". Update it when she passes.
 - LLB is listed as "Resuming 2027". Confirm this with her if it changes.
