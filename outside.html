@@ -115,7 +115,7 @@
   .marquee span.s{font-style:normal;color:var(--rust);font-size:20px;align-self:center}
   @keyframes slide{to{transform:translateX(-50%)}}
 
-  section{padding:80px 0}
+  section{padding:56px 0}
 
   /* ========== intro ========== */
   .intro{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
@@ -161,7 +161,7 @@
   }
 
   /* ========== work ========== */
-  .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:70px}
+  .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:36px}
   .sec-head p{color:var(--ink-soft)}
   @media(max-width:860px){.sec-head{grid-template-columns:1fr;gap:20px}}
   .jobs{border-top:1px solid var(--ink)}
@@ -325,7 +325,7 @@
   @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}
 
   /* ========== footer ========== */
-  footer{background:var(--ink);color:var(--cream);padding:130px 0 40px}
+  footer{background:var(--ink);color:var(--cream);padding:64px 0 32px}
   footer .script{color:var(--gold);font-size:48px}
   footer h2{font-size:clamp(48px,7vw,104px);margin-top:8px;max-width:11em}
   footer h2 em{color:var(--gold)}
@@ -432,19 +432,6 @@
   @media(max-width:900px){.wr-grid{grid-template-columns:1fr;gap:50px}}
 
 
-  /* ========== survivor note ========== */
-  .note{background:var(--sage);padding:110px 0}
-  .note .inner{max-width:680px;margin:0 auto;text-align:left}
-  .note .label{color:var(--ink-soft)}
-  .note h2{font-size:clamp(34px,4vw,52px);margin:14px 0 26px}
-  .note p{font-family:var(--serif);font-size:19px;line-height:1.65;color:var(--ink);margin-bottom:1em}
-  .help-box{margin-top:34px;border-top:1px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .help-box .label{font-size:10px;color:var(--ink-soft);display:block;margin-bottom:6px}
-  .help-box a{font-family:var(--display);font-size:34px;text-decoration:none;color:var(--ink);border-bottom:1px solid transparent;transition:border-color .3s}
-  .help-box a:hover,.help-box a:focus-visible{border-bottom-color:var(--ink)}
-  .help-box small{display:block;font-size:14px;color:var(--ink-soft);margin-top:4px}
-  .note .src{font-size:13px;color:var(--ink-soft);margin-top:22px}
-  @media(max-width:600px){.help-box{grid-template-columns:1fr}}
 
 
   /* ========== v4: header + hero fit ========== */
@@ -549,7 +536,7 @@
 
 
   /* ========== v5: lean ========== */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:0}
   .card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
   .card .art{aspect-ratio:4/3}
   .card .art svg{width:74%;height:74%}
@@ -564,10 +551,10 @@
   .card .tech span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line)}
   .card .go{margin-top:auto;padding-top:22px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--ink)}
   .card .go small{display:block;margin-top:6px;font-size:10px;letter-spacing:.16em;color:var(--ink-soft);font-weight:400}
-  .also-line{margin-top:34px;color:var(--ink-soft);font-size:15.5px;max-width:60em}
+  .also-line{margin-top:24px;color:var(--ink-soft);font-size:15.5px;max-width:60em}
   .also-line b{font-weight:500;color:var(--ink)}
   @media(max-width:1000px){.cards{grid-template-columns:1fr;max-width:560px}}
-  .edu-in{background:none;margin-top:90px}
+  .edu-in{background:none;margin-top:48px}
   .edu-in .edu-grid{margin-top:0}
   .edu-in .q{padding:14px 0}
   .edu-in .certs{color:var(--ink-soft);font-size:15.5px;line-height:1.8;padding-top:14px;border-top:1px solid var(--ink)}
@@ -579,10 +566,6 @@
   .outside .marks{display:flex;gap:34px;align-items:center;margin-top:34px}
   .outside .marks img{height:54px;width:auto;mix-blend-mode:multiply;opacity:.85}
   @media(max-width:900px){.outside{grid-template-columns:1fr;gap:46px}.outside .ph{max-width:380px}}
-  .note-line{background:var(--sage);padding:30px 0}
-  .note-line p{max-width:900px;font-size:15px;color:var(--ink-soft);line-height:1.7}
-  .note-line p b{font-weight:500;color:var(--ink)}
-  .note-line a{color:var(--ink);border-bottom:1px solid var(--sand-deep);white-space:nowrap}
 
   .oplate{position:relative;margin:0;width:min(420px,100%);justify-self:center}
   .oplate::before{content:"";position:absolute;z-index:-1;top:-34px;left:-34px;width:78%;height:86%;background:var(--sand);opacity:.55}
@@ -592,7 +575,7 @@
   .oplate figcaption .label{font-size:10px;color:#3e3227}
   .oplate .cap-name{font-family:var(--display);font-style:italic;font-size:19px}
   @media(max-width:900px){.oplate{justify-self:start;width:min(340px,82vw);margin-left:24px}.oplate::before{top:-20px;left:-20px}}
-  .out-text{padding:100px 0 110px}
+  .out-text{padding:56px 0 64px}
   .ocards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
   .ocard{display:flex;flex-direction:column}
   .ocard .oimg{aspect-ratio:4/3;overflow:hidden;display:grid;place-items:center;margin-bottom:24px}
@@ -673,13 +656,6 @@
         <a class="olink" href="https://asanda554413.substack.com/" target="_blank" rel="noopener">Read my Substack ↗</a>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ================= NOTE ================= -->
-<section class="note-line" id="note" aria-label="A note">
-  <div class="wrap">
-    <p><b>I am a survivor of gender-based violence.</b> If you or someone you know needs help, the GBV Command Centre is open 24 hours on <a href="tel:0800428428">0800 428 428</a>, or dial <a href="tel:*120*7867%23">*120*7867#</a> for a free call-back.</p>
   </div>
 </section>
 
