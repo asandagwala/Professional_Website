@@ -475,6 +475,22 @@
     .badge{left:auto;right:-30px;bottom:8%}
   }
 
+
+  /* ========== foundation (navy + gold) ========== */
+  .fdn{background:#0d1430;color:#e9e2d3;position:relative;overflow:hidden}
+  .fdn::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 15% 50%,rgba(212,175,95,.10),transparent 70%)}
+  .fdn-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+  .fdn-logo{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(212,175,95,.25),0 50px 90px -50px rgba(0,0,0,.8)}
+  .fdn-logo img{width:100%;height:auto}
+  .fdn .label{color:#d4af5f}
+  .fdn h2{color:#f4ede0;margin:16px 0 28px}
+  .fdn h2 em{color:#d4af5f}
+  .fdn p{font-family:var(--serif);font-size:19px;line-height:1.65;color:#cfc7b8;max-width:30em;margin-bottom:1em}
+  .fdn .facts{display:flex;gap:56px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(212,175,95,.3)}
+  .fdn .facts b{display:block;font-family:var(--display);font-weight:300;font-size:52px;line-height:1;color:#f4ede0}
+  .fdn .facts span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#d4af5f}
+  @media(max-width:900px){.fdn-grid{grid-template-columns:1fr;gap:50px}}
+
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -952,15 +968,18 @@
 </section>
 
 <!-- ================= FOUNDATION ================= -->
-<section class="split" id="foundation">
-  <div class="l"><div class="logo-crop rv"><img src="images/foundation-logo.png" alt="Asanda Gwala-Dunn Foundation for Girls logo"></div></div>
-  <div class="r">
-    <div class="label rv">№ 009 — Giving back</div>
-    <h2 class="rv">Foundation <em>for Girls</em></h2>
-    <p class="rv">In 2018 I started giving sanitary towels to girls in rural eShowe, KwaZulu-Natal. It was a simple idea. A girl shouldn't miss school because of her period.</p><p class="rv" style="margin-top:14px">Loving people has to be practical, or it doesn't count.</p>
-    <div class="facts rv">
-      <div><b>2018</b><span>Founded</span></div>
-      <div><b>eShowe</b><span>Rural KZN</span></div>
+<section class="fdn" id="foundation">
+  <div class="wrap fdn-grid">
+    <figure class="fdn-logo rv"><img src="images/foundation-logo.webp" alt="Asanda Gwala-Dunn Foundation for Girls logo"></figure>
+    <div class="fdn-text">
+      <div class="label rv">№ 009 — Giving back</div>
+      <h2 class="rv">The Foundation <em>for Girls</em></h2>
+      <p class="rv">In 2018 I started giving sanitary towels to girls in rural eShowe, KwaZulu-Natal. It was a simple idea. A girl shouldn't miss school because of her period.</p>
+      <p class="rv">Loving people has to be practical, or it doesn't count.</p>
+      <div class="facts rv">
+        <div><b>2018</b><span>Founded</span></div>
+        <div><b>eShowe</b><span>Rural KwaZulu-Natal</span></div>
+      </div>
     </div>
   </div>
 </section>
