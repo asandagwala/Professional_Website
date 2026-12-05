@@ -25,7 +25,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 ### Things she loved
 - The **translator card** (`#translate`). It types out client quote → user story → Given-When-Then → Java code. Keep it.
 - The **lexicon** (horizontal scroll of dictionary-style words: Tolerance, Compliance, Corrosion, Brownfield, Refactor, Ubuntu). The wording there is hers. Don't rewrite it.
-- The editorial photo plate in the hero, on a tan panel.
+- The editorial photo plate in the hero. The tan panel behind it was removed: she called it "a massive brown square". Do not add large decorative colour blocks.
 
 ### Things she disliked (don't bring back)
 - A vlog or confessional tone.
@@ -60,7 +60,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 - One static page: `index.html` (inline CSS and JS). Images are in `images/` (webp). The CV is in `cv/`.
 - Fonts: Cormorant Garamond, Ovo, Parisienne, Jost (Google Fonts).
-- **Two pages.** `index.html` is the professional page. Its sections, marked with `<!-- ================= NAME ================= -->` comments, are: MASTHEAD, HERO, TRANSLATOR, LEXICON, PROJECTS (three compact cards plus one "Also built" line), WORK (collapsed roles, Volunteering, and Education folded in), CONTACT. `outside.html` is "Outside work": the full-width skydive photo she prefers (not framed or arched), three plain sentences, at most three sentences (foundation, Healing Botanicals, Substack, 75 Hard/skydive), the foundation and Healing Botanicals logos, and the survivor note as a single line. The nav and contact footer link to it.
+- **Two pages.** `index.html` is the professional page. Its sections, marked with `<!-- ================= NAME ================= -->` comments, are: MASTHEAD, HERO, TRANSLATOR, LEXICON, PROJECTS (three compact cards plus one "Also built" line), WORK (collapsed roles, Volunteering, and Education folded in), CONTACT. `outside.html` is "Outside work": the full-width skydive photo she prefers (not framed or arched), three matching cards (Foundation logo, Healing Botanicals logo, Lion's Head photo) with a title and one or two plain sentences each, at most three sentences (foundation, Healing Botanicals, Substack, 75 Hard/skydive), the foundation and Healing Botanicals logos, and the survivor note as a single line. The nav and contact footer link to it.
 - **Plain, clear sentences.** She said some earlier copy "makes absolutely no sense". Write complete, grammatical sentences that are easy to read. Avoid clever fragments and slogans like "Same person. Different hours." or "Fear is just information."
 - **Brevity is a hard rule.** She found the long version "terrible": too many stories, too much scrolling. Do not add sections, case-study essays or extra personal stories. Faith is deliberately left out (could read as controversial). The "Mom" section was removed at her request. The Profile and Capabilities sections were cut.
 - JS: scroll reveals (IntersectionObserver; the clip-path goes on the `img`, not the observed element), count-up stats, parallax, the pinned horizontal lexicon scroll (off under 860px), live Cape Town clock, job accordion, translator typewriter. Respects `prefers-reduced-motion`.
