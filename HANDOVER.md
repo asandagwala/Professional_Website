@@ -47,7 +47,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ### Placement rules
 - **3C South Coast** is **volunteering**, not employment. It sits under "Volunteering & community".
-- **Healing Botanicals** is a passion project. It is **not** formal employment and is currently not on the site or CV. Ask her before adding it anywhere, e.g. "Off the clock".
+- **Healing Botanicals** is a passion project, **not** formal employment. She wants it included creatively, not removed. It now sits in "Off the clock" as an "after hours" herbarium specimen label (`.herb` / `#specimen`, with a sprig that draws itself on scroll). It is not on the CV.
 - **WeThinkCode_ project code belongs to WeThinkCode_.** Describe the projects (e.g. Robot Worlds) but never publish or copy their code.
 - Survivor note (GBV): kept short and restrained, with SA helplines (GBV Command Centre 0800 428 428, *120*7867#). Don't expand it.
 
@@ -79,6 +79,6 @@ Then open http://localhost:8765. In Claude Code, `.claude/launch.json` (gitignor
 
 ## Open items / ideas
 - **Go live:** not deployed yet. GitHub Pages (Settings → Pages → deploy from `main`, root) would work as-is, since it is static. Vercel is the other option; she already uses it.
-- Decide with her whether Healing Botanicals appears anywhere at all.
+- Ask whether she wants Healing Botanicals mentioned on the CV too (e.g. a one-line "Outside work" note).
 - ECBA™ is listed as "Enrolled". Update it when she passes.
 - LLB is listed as "Resuming 2027". Confirm this with her if it changes.

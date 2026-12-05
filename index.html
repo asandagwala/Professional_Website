@@ -523,6 +523,27 @@
   .vol-row p{font-size:15.5px;color:var(--ink-soft);margin-top:4px}
   @media(max-width:860px){.vol-row{grid-template-columns:1fr;gap:4px}}
 
+
+  /* ========== after hours: Healing Botanicals ========== */
+  .herb{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center;margin:120px 0 40px}
+  .herb .script{display:block}
+  .herb h2 em{color:var(--sand-deep)}
+  .herb p.lead{margin-top:22px;color:var(--ink-soft);max-width:30em}
+  .specimen{position:relative;background:var(--paper);border:1px solid var(--line);padding:38px 40px 30px;box-shadow:0 40px 70px -50px rgba(36,33,29,.55);rotate:-1.2deg}
+  .specimen::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(194,166,140,.45);transform:rotate(2deg)}
+  .specimen svg{display:block;width:100%;height:210px;margin-bottom:22px}
+  .specimen svg path{fill:none;stroke:#6f7a5a;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);transition:stroke-dashoffset 2.6s cubic-bezier(.6,0,.2,1)}
+  .specimen svg .leaf{fill:rgba(111,122,90,.12)}
+  .specimen.in svg path{stroke-dashoffset:0}
+  .specimen dl{display:grid;grid-template-columns:120px 1fr;border-top:1px solid var(--ink);font-size:15px}
+  .specimen dt,.specimen dd{padding:9px 0;border-bottom:1px solid var(--line)}
+  .specimen dt{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand-deep);padding-top:12px}
+  .specimen dd{font-family:var(--serif);color:var(--ink)}
+  .specimen dd i{font-family:var(--display);font-size:18px}
+  .specimen .no{position:absolute;top:18px;right:22px;font-size:10px;letter-spacing:.2em;color:var(--rust)}
+  @media(max-width:900px){.herb{grid-template-columns:1fr;gap:50px;margin-top:80px}.specimen{rotate:none;padding:30px 24px 24px}.specimen dl{grid-template-columns:96px 1fr}}
+  @media(prefers-reduced-motion:reduce){.specimen svg path{transition:none;stroke-dashoffset:0}}
+
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -1021,6 +1042,33 @@
       <div class="stat rv"><b><span data-count="4.3" data-dec="1">0</span><small>★</small></b><h4>Airbnb rating</h4><p>Hospitality is a skill too.</p></div>
     </div>
 
+    <div class="herb">
+      <div>
+        <span class="script rv">after hours</span>
+        <h2 class="rv">I grow something <em>slower.</em></h2>
+        <p class="lead rv">When the laptop closes, I run Healing Botanicals, a small passion project. I source the products, manage the stock, pack the orders and look after the customers.</p>
+        <p class="lead rv" style="margin-top:14px">It's the smallest business I've run. It still teaches me the most. Every requirement has a real customer behind it.</p>
+      </div>
+      <figure class="specimen rv" id="specimen">
+        <span class="no">№ HB-01</span>
+        <svg viewBox="0 0 400 210" aria-hidden="true">
+          <path d="M200 205 C198 160 204 120 196 80 C190 50 200 25 212 8"/>
+          <path class="leaf" d="M199 150 C170 140 150 118 140 92 C168 98 190 118 199 150Z"/>
+          <path class="leaf" d="M201 128 C228 120 250 98 258 72 C232 80 210 100 201 128Z"/>
+          <path class="leaf" d="M197 98 C176 88 164 68 160 46 C182 54 194 74 197 98Z"/>
+          <path class="leaf" d="M199 74 C218 66 230 48 232 28 C214 36 202 52 199 74Z"/>
+          <path d="M120 205 L280 205"/>
+        </svg>
+        <dl>
+          <dt>Specimen</dt><dd><i>Healing Botanicals</i></dd>
+          <dt>Habitat</dt><dd>Evenings and weekends</dd>
+          <dt>Type</dt><dd>Passion project</dd>
+          <dt>Care</dt><dd>Sourcing, stock, orders, customers</dd>
+          <dt>Collected by</dt><dd>A. Dunn, Cape Town</dd>
+        </dl>
+      </figure>
+    </div>
+
     <div class="loves">
       <div class="img rv clip"><img data-speed="-0.06" src="images/portrait-lionshead.webp" alt="Asanda at the summit beacon on Lion's Head above Cape Town"></div>
       <div>
@@ -1188,6 +1236,14 @@
   };
   steps.forEach((s,k) => s.addEventListener('click', () => show(k)));
   new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !started) { started = true; show(0); } }), {threshold:.3}).observe($('.tr-card'));
+
+
+  // after-hours specimen: draw the sprig on view
+  const spec = $('#specimen');
+  if (spec) {
+    spec.querySelectorAll('path').forEach(p => p.style.setProperty('--len', Math.ceil(p.getTotalLength())));
+    new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { spec.classList.add('in'); o.disconnect(); } }), {threshold:.35}).observe(spec);
+  }
 
   // accordion jobs
   $$('.job').forEach(j => j.addEventListener('click', () => j.classList.toggle('open')));
