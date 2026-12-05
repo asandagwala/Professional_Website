@@ -512,6 +512,17 @@
   }
   @media (prefers-reduced-motion:reduce){.plate{opacity:1;transform:none;animation:none}}
 
+
+  /* ========== volunteering ========== */
+  .vol{margin-top:60px;background:var(--paper);padding:30px 34px;border-left:2px solid var(--rust)}
+  .vol > .label{color:var(--rust);font-size:10.5px}
+  .vol-row{display:grid;grid-template-columns:150px 1fr;gap:34px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .vol-row:last-child{border-bottom:0}
+  .vol-row .yr{color:var(--ink-soft);padding-top:5px}
+  .vol-row h4{font-family:var(--serif);font-weight:400;font-size:19px}
+  .vol-row p{font-size:15.5px;color:var(--ink-soft);margin-top:4px}
+  @media(max-width:860px){.vol-row{grid-template-columns:1fr;gap:4px}}
+
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -629,7 +640,6 @@
           <li>Occupational Diploma in Software Engineering · WeThinkCode_</li>
           <li>ECBA™ Business Analysis certification · IIBA</li>
           <li>Co-founder · MASLink</li>
-          <li>Founder · Healing Botanicals</li>
         </ul>
       </div>
     </div>
@@ -717,7 +727,7 @@
         <div class="label num rv">№ 005 — Experience</div>
         <h2 class="rv" style="margin-top:16px">Professional <em>experience.</em></h2>
       </div>
-      <p class="rv">Seven roles. Four industries. One habit: learn how the system works, then make it work better.</p>
+      <p class="rv">Five roles. Four industries. One habit: learn how the system works, then make it work better.</p>
     </div>
     <div class="jobs">
       <div class="job rv open">
@@ -728,24 +738,10 @@
         <div class="plus">+</div>
       </div>
       <div class="job rv open">
-        <div class="when label">2026 — Now</div>
-        <div><h3>Founder &amp; Operations Manager</h3><div class="org">Healing Botanicals</div></div>
-        <div class="sum-wrap"><div class="sum">Founded and run a botanicals business covering product sourcing, operations and online sales.</div>
-          <div class="more"><ul><li>Manage product development, supplier coordination, inventory, order fulfilment and the customer purchasing experience</li><li>Analyse sales and product performance to guide purchasing and marketing decisions, find opportunities and improve operations</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
         <div class="when label">2025 — Now</div>
         <div><h3>Software Engineering (Occupational Diploma)</h3><div class="org">WeThinkCode_ · Cape Town</div></div>
         <div class="sum-wrap"><div class="sum">Sixteen-month, full-time software engineering programme.</div>
           <div class="more"><ul><li>Java, Python, JavaScript and SQL, working in Agile teams with Git, GitHub and GitLab</li><li>Object-oriented design with UML, test-driven development with JUnit, and BDD acceptance testing</li><li>Brownfield modernisation of a legacy client-server system, plus CI/CD pipelines and Docker</li><li>Relational database design, REST APIs, JSON socket protocols and layered architecture</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
-        <div class="when label">2025 — Now</div>
-        <div><h3>Freelance Digital Content Coordinator</h3><div class="org">3C South Coast · Remote</div></div>
-        <div class="sum-wrap"><div class="sum">Coordinate digital content delivery in a fully remote team.</div>
-          <div class="more"><ul><li>Create presentations and communication materials with Canva and AI tools</li><li>Keep digital assets organised, work with stakeholders, and manage deadlines independently</li></ul></div></div>
         <div class="plus">+</div>
       </div>
       <div class="job rv open">
@@ -769,6 +765,11 @@
           <div class="more"><ul><li>Performed preventive maintenance, replaced worn components, and supported repairs and overhauls</li><li>Diagnosed mechanical faults and helped troubleshoot equipment</li><li>Read technical drawings, schematics and equipment manuals, and worked to OHSA standards</li></ul></div></div>
         <div class="plus">+</div>
       </div>
+    </div>
+    <div class="vol rv">
+      <div class="label">Volunteering &amp; community</div>
+      <div class="vol-row"><span class="label yr">2018 — Now</span><div><h4>Founder · Asanda Gwala-Dunn Foundation for Girls</h4><p>Sanitary towels for girls in rural eShowe, KwaZulu-Natal, so that no girl misses school because of her period.</p></div></div>
+      <div class="vol-row"><span class="label yr">2025 — Now</span><div><h4>Digital Content Coordinator (volunteer) · 3C South Coast</h4><p>Remote. Presentations and communication materials with Canva and AI tools, organised digital assets, and work with stakeholders to deadlines.</p></div></div>
     </div>
   </div>
 </section>

@@ -1,0 +1,84 @@
+# Handover: Asanda Dunn's professional website
+
+Read this first if you are Claude (or anyone) picking this project up on another device.
+
+## What this is
+
+A personal website for **Asanda Dunn**, an IT business analyst and software engineer in Cape Town. It works as a professional CV with depth and personality. It is not a personal blog or vlog.
+
+- Repo: https://github.com/asandagwala/Professional_Website (branch `main`)
+- Clone it from GitHub, not from any local scratch folder.
+
+## What Asanda wants (read this carefully)
+
+1. **Professional first.** It must read as a strong CV for business analysis and software roles. Earlier drafts undersold her skills and felt too personal. Lead with substance: experience, projects, skills, qualifications.
+2. **Show, don't tell.** Her life story (mechanical fitting, law, running a business, divorce, starting over in tech) should come through *indirectly*, using creative devices, not as a confession. She rejected copy that just pasted her biography onto the page.
+3. **Her voice.** She writes on Substack (https://asanda554413.substack.com/). Short, plain, declarative sentences. Contrasts ("I speak business. I speak code."). Understated about hard things. No exclamation marks. South African / British spelling (organisation, analyse, programme).
+4. **Creative layout with live movement.** An editorial "folio" aesthetic: cream, sand and rust palette, serif display type, animations on scroll.
+5. **Her core belief:** software should be built for the people who use it, not to show off developer skills. Her strength is translating between technical and non-technical people. Code Your Future (2026 ITP cohort) gave her strong feedback on exactly this.
+
+### Things she loved
+- The **translator card** (`#translate`). It types out client quote → user story → Given-When-Then → Java code. Keep it.
+- The **lexicon** (horizontal scroll of dictionary-style words: Tolerance, Compliance, Corrosion, Brownfield, Refactor, Ubuntu). The wording there is hers. Don't rewrite it.
+- The editorial photo plate in the hero, on a tan panel.
+
+### Things she disliked (don't bring back)
+- A vlog or confessional tone.
+- Hero tiles or badges overlapping the buttons (too cluttered).
+- "Load-bearing" and "Tender" lexicon entries.
+- The arch-shaped hero photo.
+- "Still studying". Use "lifelong learner" framing instead.
+- "N3" in the mechanical qualification. It is just "National Certificate in Mechanical Engineering: Fitting and Machining".
+- Making MASLink about her. MASLink is a **brand she co-founded**. Describe the brand neutrally and give her role as "Co-founder".
+
+## Facts to keep straight
+
+- Name: **Asanda Dunn**. The Foundation keeps its name: *Asanda Gwala-Dunn Foundation for Girls* (2018, sanitary towels for girls in rural eShowe, KZN).
+- She is not on LinkedIn. Contact is by **email only**: asandagwala@gmail.com, plus GitHub and Substack.
+- **No phone number anywhere**, on the site or in the CV.
+- YES AI Hub Hackathon win (MASLink): **2026**, with a six-month incubation.
+- Mandla Ntuli Inc. (2019–2021): Paralegal & Bid Office Coordinator. Five municipal contracts.
+- Weld Dunn Engineering (2021–2024): founder. Transnet ports, KZN Department of Health, corrosion protection, welding, boilermaking.
+- PB Maintenance (2017–2019): apprentice mechanical fitter.
+- WeThinkCode_ (2025–): Occupational Diploma in Software Engineering.
+- **Uhuru** (live prototype: https://uhuru-pi.vercel.app/): a stablecoin cross-border payments prototype (formerly called "Famba" in her codebase). She built the **whole stack**. It is on testnet, so no real money moves.
+- **Imvelaphi** (https://imvelaphi-family-tree.vercel.app/): a family archive. She built the **whole stack**.
+- MASLink preview: https://maslink-preview.vercel.app/
+
+### Placement rules
+- **3C South Coast** is **volunteering**, not employment. It sits under "Volunteering & community".
+- **Healing Botanicals** is a passion project. It is **not** formal employment and is currently not on the site or CV. Ask her before adding it anywhere, e.g. "Off the clock".
+- **WeThinkCode_ project code belongs to WeThinkCode_.** Describe the projects (e.g. Robot Worlds) but never publish or copy their code.
+- Survivor note (GBV): kept short and restrained, with SA helplines (GBV Command Centre 0800 428 428, *120*7867#). Don't expand it.
+
+## How the site is built
+
+- One static page: `index.html` (inline CSS and JS). Images are in `images/` (webp). The CV is in `cv/`.
+- Fonts: Cormorant Garamond, Ovo, Parisienne, Jost (Google Fonts).
+- Sections are marked with `<!-- ================= NAME ================= -->` comments. Order: MASTHEAD, HERO, TRANSLATOR, PROFILE, LEXICON, WORK (with a Volunteering block), CAPABILITIES, PROJECTS, EDUCATION, FOUNDATION (navy/gold), OFF THE CLOCK, WRITING, NOTE (survivor note), MOTHER, CONTACT.
+- JS: scroll reveals (IntersectionObserver; the clip-path goes on the `img`, not the observed element), count-up stats, parallax, the pinned horizontal lexicon scroll (off under 860px), live Cape Town clock, job accordion, translator typewriter. Respects `prefers-reduced-motion`.
+
+### Preview locally
+```
+python -m http.server 8765
+```
+Then open http://localhost:8765. In Claude Code, `.claude/launch.json` (gitignored) can hold this as a config named `site`.
+
+### The downloadable CV
+- Source: `cv/cv-source.html`. This is a curated, two-page A4 CV written for BA and software roles. It is **not** her old uploaded CV.
+- Output: `cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf` (linked from the hero and contact buttons).
+- Regenerate after editing the source (Windows, Edge headless, from Git Bash):
+```
+"/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="C:\\path\\to\\Professional_Website\\cv\\Asanda-Dunn-IT-Business-Analyst-CV.pdf" "file:///C:/path/to/Professional_Website/cv/cv-source.html"
+```
+  Or open `cv-source.html` in Chrome or Edge, Print, Save as PDF, A4, no headers or footers. Check that it stays at **two pages**.
+
+## Working practice
+- Commit regularly with clear messages and push to `origin main`. She asked for this.
+- Check visual changes at her screen size (about 1880×900) and on mobile.
+
+## Open items / ideas
+- **Go live:** not deployed yet. GitHub Pages (Settings → Pages → deploy from `main`, root) would work as-is, since it is static. Vercel is the other option; she already uses it.
+- Decide with her whether Healing Botanicals appears anywhere at all.
+- ECBA™ is listed as "Enrolled". Update it when she passes.
+- LLB is listed as "Resuming 2027". Confirm this with her if it changes.
