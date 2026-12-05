@@ -47,7 +47,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ### Placement rules
 - **3C South Coast** is **volunteering**, not employment. It sits under "Volunteering & community".
-- **Healing Botanicals** is a passion project, **not** formal employment. She wants it included creatively, not removed. It now sits in "Off the clock" as a short "after hours" note ("Why should coffee have all the fun?") beside a herbarium specimen label carrying her logo (images/healing-botanicals.webp). She gave a long brand story only as context: keep the site copy brief (`.herb` / `#specimen`, with a sprig that draws itself on scroll). It is not on the CV.
+- **Healing Botanicals** is a passion project, **not** formal employment. She wants it included creatively, not removed. It now sits in "Off the clock" as a short "after hours" note ("Why should coffee have all the fun?") beside a pinned card with a drawn sprig, her logo (images/healing-botanicals.webp) and her tagline. She disliked a "specimen label" table of mock catalogue wording on that card, so do not add labels or invented copy there. She gave a long brand story only as context: keep the site copy brief (`.herb` / `#specimen`, with a sprig that draws itself on scroll). It is not on the CV.
 - **WeThinkCode_ project code belongs to WeThinkCode_.** Describe the projects (e.g. Robot Worlds) but never publish or copy their code.
 - Survivor note (GBV): kept short and restrained, with SA helplines (GBV Command Centre 0800 428 428, *120*7867#). Don't expand it.
 
