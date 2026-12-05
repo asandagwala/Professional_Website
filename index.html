@@ -535,6 +535,9 @@
   .specimen svg path{fill:none;stroke:#6f7a5a;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);transition:stroke-dashoffset 2.6s cubic-bezier(.6,0,.2,1)}
   .specimen svg .leaf{fill:rgba(111,122,90,.12)}
   .specimen.in svg path{stroke-dashoffset:0}
+  .specimen svg{height:170px;margin-bottom:6px}
+  .specimen .hb-logo{display:block;width:62%;margin:0 auto 22px;mix-blend-mode:multiply}
+  .specimen .hb-tag{margin-top:16px;text-align:center;font-family:var(--display);font-style:italic;font-size:17px;color:var(--sand-deep)}
   .specimen dl{display:grid;grid-template-columns:120px 1fr;border-top:1px solid var(--ink);font-size:15px}
   .specimen dt,.specimen dd{padding:9px 0;border-bottom:1px solid var(--line)}
   .specimen dt{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand-deep);padding-top:12px}
@@ -1045,9 +1048,8 @@
     <div class="herb">
       <div>
         <span class="script rv">after hours</span>
-        <h2 class="rv">I grow something <em>slower.</em></h2>
-        <p class="lead rv">When the laptop closes, I run Healing Botanicals, a small passion project. I source the products, manage the stock, pack the orders and look after the customers.</p>
-        <p class="lead rv" style="margin-top:14px">It's the smallest business I've run. It still teaches me the most. Every requirement has a real customer behind it.</p>
+        <h2 class="rv">Why should coffee have <em>all the fun?</em></h2>
+        <p class="lead rv">When the laptop closes, I run Healing Botanicals, my passion project. Botanical blends for people who'd like tea to be a ritual, not a remedy.</p>
       </div>
       <figure class="specimen rv" id="specimen">
         <span class="no">№ HB-01</span>
@@ -1059,13 +1061,14 @@
           <path class="leaf" d="M199 74 C218 66 230 48 232 28 C214 36 202 52 199 74Z"/>
           <path d="M120 205 L280 205"/>
         </svg>
+        <img class="hb-logo" src="images/healing-botanicals.webp" alt="Healing Botanicals">
         <dl>
-          <dt>Specimen</dt><dd><i>Healing Botanicals</i></dd>
-          <dt>Habitat</dt><dd>Evenings and weekends</dd>
-          <dt>Type</dt><dd>Passion project</dd>
-          <dt>Care</dt><dd>Sourcing, stock, orders, customers</dd>
+          <dt>Specimen</dt><dd>Herbs, flowers, roots, leaves</dd>
+          <dt>Habitat</dt><dd>The morning cup</dd>
+          <dt>Grown</dt><dd>Evenings and weekends</dd>
           <dt>Collected by</dt><dd>A. Dunn, Cape Town</dd>
         </dl>
+        <figcaption class="hb-tag">Botanicals that elevate your lifestyle.</figcaption>
       </figure>
     </div>
 
