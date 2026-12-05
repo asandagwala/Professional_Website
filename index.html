@@ -547,6 +547,49 @@
   @media(max-width:900px){.herb{grid-template-columns:1fr;gap:50px;margin-top:80px}.specimen{rotate:none;padding:30px 24px 24px}.specimen dl{grid-template-columns:96px 1fr}}
   @media(prefers-reduced-motion:reduce){.specimen svg path{transition:none;stroke-dashoffset:0}}
 
+
+  /* ========== v5: lean ========== */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+  .card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+  .card .art{aspect-ratio:4/3}
+  .card .art svg{width:74%;height:74%}
+  .card .body{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:44px;line-height:1}
+  .card .script{font-size:24px;margin:2px 0 14px;display:block}
+  .card p{color:var(--ink-soft);font-size:15.5px;line-height:1.6}
+  .card .who{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--serif);font-size:15.5px;color:var(--ink)}
+  .card .who b{font-family:var(--sans);font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);display:block;margin-bottom:4px}
+  .card .figs{gap:28px;margin-top:16px}.card .figs b{font-size:36px}
+  .card .tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+  .card .tech span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line)}
+  .card .go{margin-top:auto;padding-top:22px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--ink)}
+  .card .go small{display:block;margin-top:6px;font-size:10px;letter-spacing:.16em;color:var(--ink-soft);font-weight:400}
+  .card .art .cap{display:none}
+  #work .job{padding:24px 0;gap:30px}
+  #work .job h3{font-size:27px}
+  #work .sec-head{margin-bottom:40px}
+  #work .vol{margin-top:40px;padding:22px 30px}
+  .edu-in{margin-top:70px}
+  .also-line{margin-top:34px;color:var(--ink-soft);font-size:15.5px;max-width:60em}
+  .also-line b{font-weight:500;color:var(--ink)}
+  @media(max-width:1000px){.cards{grid-template-columns:1fr;max-width:560px}}
+  .edu-in{background:none;margin-top:90px}
+  .edu-in .edu-grid{margin-top:0}
+  .edu-in .q{padding:14px 0}
+  .edu-in .certs{color:var(--ink-soft);font-size:15.5px;line-height:1.8;padding-top:14px;border-top:1px solid var(--ink)}
+  .outside{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+  .outside .ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0}
+  .outside .ph img{width:100%;height:120%;object-fit:cover}
+  .outside p.lead{margin-top:26px;color:var(--ink-soft);max-width:31em}
+  .outside p.lead a{color:var(--ink);border-bottom:1px solid var(--sand)}
+  .outside .marks{display:flex;gap:34px;align-items:center;margin-top:34px}
+  .outside .marks img{height:54px;width:auto;mix-blend-mode:multiply;opacity:.85}
+  @media(max-width:900px){.outside{grid-template-columns:1fr;gap:46px}.outside .ph{max-width:380px}}
+  .note-line{background:var(--sage);padding:30px 0}
+  .note-line p{max-width:900px;font-size:15px;color:var(--ink-soft);line-height:1.7}
+  .note-line p b{font-weight:500;color:var(--ink)}
+  .note-line a{color:var(--ink);border-bottom:1px solid var(--sand-deep);white-space:nowrap}
+
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -569,9 +612,9 @@
       <nav>
         <a href="#translate">How I work</a>
         <a href="#lexicon">Lexicon</a>
-        <a href="#work">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
+        <a href="#work">Experience</a>
+        <a href="outside.html">Outside work</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -641,41 +684,12 @@
   </div>
 </section>
 
-<!-- ================= PROFILE ================= -->
-<section id="profile">
-  <div class="wrap profile">
-    <div>
-      <div class="label num rv">№ 003 — Profile</div>
-      <h2 class="rv">I didn't start in tech. <em>That's the point.</em></h2>
-      <p class="big rv">I've run a business's budgets, payroll, contracts and procurement. I've coordinated the bids behind five municipal contracts. I've kept a law firm compliant with SARS, CIPC and the Legal Practice Council.</p>
-      <p class="rv">So when a stakeholder describes a problem, I usually recognise it. I've probably had it.</p>
-      <p class="rv">Now I turn those problems into requirements, user stories and testable acceptance criteria. Then I help build the software. I'm completing an Occupational Diploma in Software Engineering at WeThinkCode_ and the IIBA's Entry Certificate in Business Analysis (ECBA™).</p>
-    </div>
-    <div>
-      <div class="glance rv">
-        <div><b><span data-count="8">0</span><small>+</small></b><span>Years across legal, engineering and business operations</span></div>
-        <div><b data-count="5">0</b><span>Municipal contracts won through bids I coordinated</span></div>
-        <div><b>6-fig</b><span>Engineering business founded and grown, 2021–2024</span></div>
-        <div><b data-count="3">0</b><span>Products shipped: MASLink, Uhuru and Imvelaphi</span></div>
-      </div>
-      <div class="now rv">
-        <div class="label">Currently</div>
-        <ul>
-          <li>Occupational Diploma in Software Engineering · WeThinkCode_</li>
-          <li>ECBA™ Business Analysis certification · IIBA</li>
-          <li>Co-founder · MASLink</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= LEXICON ================= -->
 <section class="story lexicon" id="lexicon">
   <div class="story-sticky">
     <div class="story-head">
       <div class="wrap">
-        <div><div class="label">№ 004 — A working vocabulary</div></div>
+        <div><div class="label">№ 003 — A working vocabulary</div></div>
         <span class="script">scroll on</span>
       </div>
     </div>
@@ -743,149 +757,19 @@
   </div>
 </section>
 
-<!-- ================= WORK ================= -->
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="label num rv">№ 005 — Experience</div>
-        <h2 class="rv" style="margin-top:16px">Professional <em>experience.</em></h2>
-      </div>
-      <p class="rv">Five roles. Four industries. One habit: learn how the system works, then make it work better.</p>
-    </div>
-    <div class="jobs">
-      <div class="job rv open">
-        <div class="when label">2026 — Now</div>
-        <div><h3>Co-founder</h3><div class="org">MASLink</div></div>
-        <div class="sum-wrap"><div class="sum">A procurement and funding platform connecting SMEs with enterprises, funders and investors.</div>
-          <div class="more"><ul><li>Winning team at the YES AI Hub Hackathon 2026, now in a six-month business incubation programme</li><li>Shaping the product, its brand and how it serves SMEs and procurement teams</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
-        <div class="when label">2025 — Now</div>
-        <div><h3>Software Engineering (Occupational Diploma)</h3><div class="org">WeThinkCode_ · Cape Town</div></div>
-        <div class="sum-wrap"><div class="sum">Sixteen-month, full-time software engineering programme.</div>
-          <div class="more"><ul><li>Java, Python, JavaScript and SQL, working in Agile teams with Git, GitHub and GitLab</li><li>Object-oriented design with UML, test-driven development with JUnit, and BDD acceptance testing</li><li>Brownfield modernisation of a legacy client-server system, plus CI/CD pipelines and Docker</li><li>Relational database design, REST APIs, JSON socket protocols and layered architecture</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
-        <div class="when label">2021 — 2024</div>
-        <div><h3>Founder &amp; Business Operations Lead</h3><div class="org">Weld Dunn Engineering &amp; Maintenance</div></div>
-        <div class="sum-wrap"><div class="sum">Founded and grew a marine and industrial engineering business into a six-figure company with public- and private-sector clients.</div>
-          <div class="more"><ul><li>Won and delivered tenders for Transnet's national ports, and served the KZN Department of Health and a broker for major South African insurers</li><li>Services included port spares supply, corrosion protection for port machinery, welding and fabrication, and boilermaking</li><li>Ran budgets, cash flow, payroll (QuickBooks), contracts, procurement and supplier relationships</li><li>Assessed client requirements, priced quotations, and managed contractors, logistics and delivery schedules</li><li>Handled recruitment, onboarding and HR administration</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
-        <div class="when label">2019 — 2021</div>
-        <div><h3>Paralegal &amp; Bid Office Coordinator</h3><div class="org">Mandla Ntuli Inc.</div></div>
-        <div class="sum-wrap"><div class="sum">Coordinated the firm's tenders, panel applications and regulatory compliance.</div>
-          <div class="more"><ul><li>Coordinated municipal tender submissions and legal panel applications, including pricing, contributing to <strong>five municipal contracts</strong></li><li>Managed compliance for SARS, CSD, CIPC, FICA and the Legal Practice Council, including annual Fidelity Fund returns</li><li>Helped review contracts and commercial agreements, and managed DocuSign and legal filing systems</li><li>Worked with finance and stakeholders to prepare quotations and supporting documents and to meet competing deadlines</li><li>Supported payroll, bookkeeping, HR administration and company registrations</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-      <div class="job rv open">
-        <div class="when label">2017 — 2019</div>
-        <div><h3>Apprentice Mechanical Fitter</h3><div class="org">PB Maintenance</div></div>
-        <div class="sum-wrap"><div class="sum">Mechanical fitting apprenticeship in an industrial maintenance environment.</div>
-          <div class="more"><ul><li>Performed preventive maintenance, replaced worn components, and supported repairs and overhauls</li><li>Diagnosed mechanical faults and helped troubleshoot equipment</li><li>Read technical drawings, schematics and equipment manuals, and worked to OHSA standards</li></ul></div></div>
-        <div class="plus">+</div>
-      </div>
-    </div>
-    <div class="vol rv">
-      <div class="label">Volunteering &amp; community</div>
-      <div class="vol-row"><span class="label yr">2018 — Now</span><div><h4>Founder · Asanda Gwala-Dunn Foundation for Girls</h4><p>Sanitary towels for girls in rural eShowe, KwaZulu-Natal, so that no girl misses school because of her period.</p></div></div>
-      <div class="vol-row"><span class="label yr">2025 — Now</span><div><h4>Digital Content Coordinator (volunteer) · 3C South Coast</h4><p>Remote. Presentations and communication materials with Canva and AI tools, organised digital assets, and work with stakeholders to deadlines.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CAPABILITIES ================= -->
-<section class="build" id="build">
-  <div class="wrap build-grid">
-    <div>
-      <div class="label num rv">№ 006 — Capabilities</div>
-      <p class="creed rv">Software should serve the <u>people who use it.</u> Not the people who wrote it.</p>
-      <p class="lead rv">I've been the non-technical person in the room. I remember what it felt like. It shapes how I analyse, design and build.</p>
-      <div class="principles">
-        <div class="pr rv"><span class="label">i.</span><div><h4>Start with the user and the business</h4><p>I make the requirements clear first, as user stories with testable Given-When-Then acceptance criteria.</p></div></div>
-        <div class="pr rv"><span class="label">ii.</span><div><h4>Translate, don't intimidate</h4><p>I explain technical decisions in plain language, so everyone can make better calls.</p></div></div>
-        <div class="pr rv"><span class="label">iii.</span><div><h4>Simple beats clever</h4><p>Readable, maintainable code that the next person can pick up, especially on brownfield projects.</p></div></div>
-      </div>
-    </div>
-    <div>
-      <figure class="photo-card rv">
-        <div class="img clip"><img data-speed="-0.05" src="images/yes-ai-hub.webp" alt="Asanda with two teammates at the YES AI Hub hackathon"></div>
-        <figcaption><span>At the YES AI Hub, where MASLink won the hackathon and joined a six-month incubation programme.</span><span class="label">2026</span></figcaption>
-      </figure>
-      <div class="cyf rv">
-        <div class="label">Code Your Future · ITP 2026</div>
-        <p>My feedback consistently highlighted one strength: I can take technical information and explain it in language that non-technical people understand and act on.</p>
-      </div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="caps">
-      <div class="cap rv"><span class="label">01</span><h4>Business analysis</h4><div class="tags"><span>Requirements analysis</span><span>User stories</span><span>Acceptance criteria</span><span>BDD · Given-When-Then</span><span>Black-box test design</span><span>Process modelling</span><span>UML &amp; system diagrams</span><span>Business research</span><span>Documentation</span></div></div>
-      <div class="cap rv"><span class="label">02</span><h4>Software engineering</h4><div class="tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL · SQLite</span><span>JDBC · DAO pattern</span><span>REST APIs</span><span>JSON / socket protocols</span><span>ERD design</span><span>Layered architecture</span><span>Semantic HTML · WCAG</span><span>Next.js · Convex</span></div></div>
-      <div class="cap rv"><span class="label">03</span><h4>Delivery</h4><div class="tags"><span>Agile · Kanban</span><span>Waterfall</span><span>SDLC</span><span>Unit &amp; acceptance testing</span><span>Build pipelines · CI/CD</span><span>Docker</span><span>Git · GitHub · GitLab</span></div></div>
-      <div class="cap rv"><span class="label">04</span><h4>Business operations</h4><div class="tags"><span>Project coordination</span><span>Procurement &amp; tendering</span><span>Contract administration</span><span>Compliance: SARS, CIPC, CSD, FICA, LPC</span><span>Risk identification</span><span>Payroll &amp; HR admin</span><span>Operational planning</span></div></div>
-      <div class="cap rv"><span class="label">05</span><h4>Communication</h4><div class="tags"><span>Translating technical concepts</span><span>Stakeholder management</span><span>Presentations</span><span>Written communication</span><span>Advanced English (CEFR C1)</span></div></div>
-      <div class="cap rv"><span class="label">06</span><h4>Tools &amp; AI</h4><div class="tags"><span>LlamaIndex (RAG)</span><span>Gemini · Llama APIs</span><span>Figma</span><span>Miro</span><span>Notion</span><span>Make</span><span>Power Automate</span><span>QuickBooks</span><span>DocuSign</span><span>Google Workspace</span><span>Microsoft Office</span></div></div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= PROJECTS ================= -->
 <section class="projects" id="projects">
   <div class="wrap">
-    <div class="tp-head">
-      <div class="label num rv">№ 007 — Projects</div>
-      <h2 class="rv" style="margin-top:16px">Technical <em>projects.</em></h2>
-    </div>
-    <div class="tps">
-      <div class="tp rv">
-        <span class="label">WeThinkCode_ · Brownfields</span>
-        <h4>Robot Worlds legacy modernisation</h4>
-        <div class="stackline">Java · SQLite · JDBC / ORM · JSON protocol · BDD / JUnit</div>
-        <ul>
-          <li>Analysed a legacy client-server application's business logic, network communication and data persistence</li>
-          <li>Defined functional requirements, user stories and testable Given-When-Then acceptance criteria</li>
-          <li>Designed and ran black-box acceptance tests against client-server behaviour</li>
-          <li>Documented the JSON messaging contracts and modelled the relational schema, in an Agile Kanban team on GitLab with CI pipelines</li>
-        </ul>
-      </div>
-      <div class="tp rv">
-        <span class="label">AI · Information retrieval</span>
-        <h4>Enterprise document retrieval engine</h4>
-        <div class="stackline">Python · LlamaIndex · OpenRouter · Llama 3.3 · BGE embeddings</div>
-        <ul>
-          <li>Designed and built a retrieval-augmented generation (RAG) pipeline for intelligent document search</li>
-          <li>Structured document ingestion, text chunking, vector indexing and retrieval workflows</li>
-          <li>Integrated language models through APIs</li>
-        </ul>
-      </div>
-      <div class="tp rv">
-        <span class="label">10Alytics Global Hackathon · 2025</span>
-        <h4>Sovereign debt crisis analytics</h4>
-        <div class="stackline">Python · SQL · Data visualisation</div>
-        <ul>
-          <li>Analysed financial and economic metrics to evaluate risk factors behind sovereign debt crises</li>
-          <li>Built queries and visualisation data models to turn complex datasets into actionable insights</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="africa">
+    <div class="sec-head">
       <div>
-        <div class="label num rv">Ventures &amp; products</div>
-        <p class="creed rv">Built <u>for here.</u></p>
+        <div class="label num rv">№ 004 — Selected work</div>
+        <h2 class="rv" style="margin-top:16px">Built <em>for here.</em></h2>
       </div>
-      <div>
-        <p class="lead rv">Most of the software we use was designed somewhere else, for someone else. I'd rather build for the Africa I know. Mobile money. Cross-border trade. Tender paperwork. Family histories that live in our elders' memories.</p>
-      </div>
+      <p class="rv">Software for the Africa I know. Tender paperwork, cross-border trade, family histories.</p>
     </div>
-
-    <article class="proj">
-      <div class="art sage rv" aria-hidden="true">
+    <div class="cards">
+      <article class="card rv">
+        <div class="art sage rv" aria-hidden="true">
         <svg viewBox="0 0 400 400">
           <g class="float">
             <rect class="doc" x="120" y="70" width="190" height="240" rx="6" transform="rotate(6 215 190)"/>
@@ -899,20 +783,17 @@
         </svg>
         <span class="cap label">Connecting businesses to opportunity</span>
       </div>
-      <div>
-        <div class="pn rv">i.</div>
-        <h3 class="rv">MASLink</h3>
-        <span class="script rv">connecting businesses to opportunity</span>
-        <div class="meta rv"><span class="solid">Co-founder</span><span>YES AI Hub Hackathon winner · 2026</span><span>In incubation</span></div>
-        <p class="rv">MASLink is a procurement and funding platform for South African businesses. It brings SMEs, enterprises, funders and investors onto one platform. Buyers publish tenders, requests for quotation and development programmes. SMEs find the opportunities that fit their business and apply.</p>
-        <p class="rv">AI-powered supplier matching and document intelligence turn tender packs into clear eligibility checklists. Transparent decision records keep each outcome and its reasons together. Throughout, the principle is fair evaluation with human oversight: <em>MASLink recommends; people decide.</em></p>
-        <div class="tech rv"><span>AI supplier matching</span><span>Document intelligence</span><span>Eligibility checklists</span><span>Transparent decisions</span></div>
-        <a class="go rv" href="https://maslink-preview.vercel.app/" target="_blank" rel="noopener">Visit MASLink ↗</a>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="art sand rv" aria-hidden="true">
+        <div class="body">
+          <h3>MASLink</h3>
+          <span class="script">connecting businesses to opportunity</span>
+          <p>A procurement and funding platform that matches South African SMEs with tenders and funding. The AI checks documents and explains every outcome. It never awards. People decide.</p>
+          <div class="who"><b>Co-founder · concept, brand, front end</b>The idea came from years of preparing tender submissions. YES AI Hub Hackathon winner, 2026.</div>
+          <div class="tech"><span>Next.js</span><span>TypeScript</span><span>Convex</span></div>
+          <a class="go" href="https://maslink-preview.vercel.app/" target="_blank" rel="noopener">Visit MASLink ↗</a>
+        </div>
+      </article>
+      <article class="card rv">
+        <div class="art sand rv" aria-hidden="true">
         <svg viewBox="0 0 400 400">
           <path class="route" d="M118 150 Q150 260 218 330"/>
           <path class="route" d="M168 160 Q180 260 218 330"/>
@@ -930,27 +811,18 @@
         </svg>
         <span class="cap label">Kenya → Cape Town in ~15 seconds</span>
       </div>
-      <div>
-        <div class="pn rv">ii.</div>
-        <h3 class="rv">Uhuru</h3>
-        <span class="script rv">freedom to trade across borders</span>
-        <p class="rv">Paying across African borders is slow and expensive. A payment from Kenya to South Africa often goes through banks in New York or London. Small businesses lose up to ~9.5% to fees and exchange rates, and wait three to five days for their money.</p>
-        <p class="rv">Uhuru is a prototype stablecoin payment gateway for small African businesses. A merchant sends a payment link or QR code on WhatsApp. The customer sees the price in their own currency and pays with mobile money (M-Pesa, MTN MoMo, Airtel), a local bank transfer or a crypto wallet. The money arrives as USDC, a digital US dollar. Merchants can also pay suppliers in other countries, cash out to rand, and ask a built-in assistant questions like "Who hasn't paid me yet?"</p>
-        <div class="figs rv">
-          <div><b>0.2%</b><span>Fee vs ~9.5%</span></div>
-          <div><b>~15s</b><span>vs 3–5 days</span></div>
+        <div class="body">
+          <h3>Uhuru</h3>
+          <span class="script">freedom to trade across borders</span>
+          <p>A stablecoin payment gateway for African small businesses. Customers pay by mobile money or bank transfer in their own currency. The merchant is paid in digital dollars.</p>
+          <div class="figs"><div><b>0.2%</b><span>Fee vs ~9.5%</span></div><div><b>~15s</b><span>vs 3–5 days</span></div></div>
+          <div class="who"><b>Full-stack developer</b>Built it end to end. Payments are verified on-chain, and the AI assistant can read but can't move money.</div>
+          <div class="tech"><span>Next.js</span><span>Convex</span><span>USDC on Base</span><span>Gemini</span></div>
+          <a class="go" href="https://uhuru-pi.vercel.app/" target="_blank" rel="noopener">Try the prototype ↗<small>Testnet · no real money moves</small></a>
         </div>
-        <div class="role rv">
-          <div class="label">My role · Full-stack developer</div>
-          <p>I built the whole stack, front end and back end. That covers the merchant dashboard and checkout screens, the payment and settlement logic, verifying wallet payments on the blockchain, live exchange rates, and the read-only AI assistant.</p>
-        </div>
-        <div class="tech rv"><span>Next.js</span><span>Convex</span><span>USDC on Base</span><span>Gemini AI</span><span>Live FX rates</span></div>
-        <a class="go rv" href="https://uhuru-pi.vercel.app/" target="_blank" rel="noopener">Try the Uhuru prototype ↗</a> <span class="go" style="margin-left:18px">Testnet · no real money moves</span>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="art blush rv" aria-hidden="true">
+      </article>
+      <article class="card rv">
+        <div class="art blush rv" aria-hidden="true">
         <svg viewBox="0 0 400 400">
           <path class="branch" d="M200 330 L200 270 M200 270 L120 270 L120 200 M200 270 L280 270 L280 200"/>
           <path class="branch g2" d="M120 200 L120 160 M120 160 L80 160 L80 110 M120 160 L160 160 L160 110"/>
@@ -962,182 +834,89 @@
         </svg>
         <span class="cap label">Where we come from</span>
       </div>
-      <div>
-        <div class="pn rv">iii.</div>
-        <h3 class="rv">Imvelaphi</h3>
-        <span class="script rv">our roots, remembered</span>
-        <p class="rv"><em>Imvelaphi</em> means "origins" in isiZulu. Across Africa, so much of our family history lives in the memories of our elders and is passed down orally. When it isn't written down, it can be lost in a generation.</p>
-        <p class="rv">Imvelaphi is a private family archive. Families build their tree across generations and record where each person was born. They keep <em>iziduko</em> (clan names), photos and stories, track birthdays and link the family WhatsApp group. They can also ask the archive questions like "Who are the elders?" or "Tell me a family story." It's built around African family life, not adapted from someone else's template.</p>
-        <div class="role rv">
-          <div class="label">My role · Full-stack developer</div>
-          <p>I built Imvelaphi end to end, front end and back end. That covers the tree and family pages, sign-in, the photo album and birthdays, and the "Ask the family" assistant.</p>
+        <div class="body">
+          <h3>Imvelaphi</h3>
+          <span class="script">our roots, remembered</span>
+          <p>A private family archive. Our family histories mostly live in our elders' memories. This keeps the tree, the <em>iziduko</em> (clan names), the photos and the stories in one place.</p>
+          <div class="who"><b>Full-stack developer</b>Built it end to end, from the family tree to the "Ask the family" assistant.</div>
+          <div class="tech"><span>Next.js</span><span>Convex</span><span>AI assistant</span></div>
+          <a class="go" href="https://imvelaphi-family-tree.vercel.app/" target="_blank" rel="noopener">Explore a sample family ↗</a>
         </div>
-        <div class="tech rv"><span>Family tree</span><span>Iziduko</span><span>Photo album</span><span>Birthdays</span><span>Ask the family</span></div>
-        <a class="go rv" href="https://imvelaphi-family-tree.vercel.app/" target="_blank" rel="noopener">Explore a sample family ↗</a>
-      </div>
-    </article>
+      </article>
+    </div>
+    <p class="also-line rv"><b>Also built:</b> a legacy modernisation of the Robot Worlds client-server system at WeThinkCode_ (requirements, BDD acceptance tests, schema design), a RAG document search engine in Python, and sovereign debt analytics for the 10Alytics Global Hackathon 2025.</p>
   </div>
 </section>
 
-<!-- ================= EDUCATION ================= -->
-<section class="edu" id="education">
+<!-- ================= WORK ================= -->
+<section id="work">
   <div class="wrap">
-    <div class="label num rv">№ 008 — Education &amp; qualifications</div>
-    <h2 class="rv" style="margin-top:16px">A lifelong <em>learner.</em></h2>
-    <div class="edu-grid">
+    <div class="sec-head">
       <div>
-        <h3 class="sub rv">Qualifications</h3>
+        <div class="label num rv">№ 005 — Experience</div>
+        <h2 class="rv" style="margin-top:16px">Professional <em>experience.</em></h2>
+      </div>
+      <p class="rv">Four roles. Four industries. One habit: learn how the system works, then make it work better.</p>
+    </div>
+    <div class="jobs">
+      <div class="job rv">
+        <div class="when label">2026 — Now</div>
+        <div><h3>Co-founder</h3><div class="org">MASLink</div></div>
+        <div class="sum-wrap"><div class="sum">A procurement and funding platform connecting SMEs with enterprises, funders and investors.</div>
+          <div class="more"><ul><li>Winning team at the YES AI Hub Hackathon 2026, now in a six-month business incubation programme</li><li>Shaping the product, its brand and how it serves SMEs and procurement teams</li></ul></div></div>
+        <div class="plus">+</div>
+      </div>
+      <div class="job rv">
+        <div class="when label">2021 — 2024</div>
+        <div><h3>Founder &amp; Business Operations Lead</h3><div class="org">Weld Dunn Engineering &amp; Maintenance</div></div>
+        <div class="sum-wrap"><div class="sum">Founded and grew a marine and industrial engineering business into a six-figure company with public- and private-sector clients.</div>
+          <div class="more"><ul><li>Won and delivered tenders for Transnet's national ports, and served the KZN Department of Health and a broker for major South African insurers</li><li>Services included port spares supply, corrosion protection for port machinery, welding and fabrication, and boilermaking</li><li>Ran budgets, cash flow, payroll (QuickBooks), contracts, procurement and supplier relationships</li><li>Assessed client requirements, priced quotations, and managed contractors, logistics and delivery schedules</li><li>Handled recruitment, onboarding and HR administration</li></ul></div></div>
+        <div class="plus">+</div>
+      </div>
+      <div class="job rv">
+        <div class="when label">2019 — 2021</div>
+        <div><h3>Paralegal &amp; Bid Office Coordinator</h3><div class="org">Mandla Ntuli Inc.</div></div>
+        <div class="sum-wrap"><div class="sum">Coordinated the firm's tenders, panel applications and regulatory compliance.</div>
+          <div class="more"><ul><li>Coordinated municipal tender submissions and legal panel applications, including pricing, contributing to <strong>five municipal contracts</strong></li><li>Managed compliance for SARS, CSD, CIPC, FICA and the Legal Practice Council, including annual Fidelity Fund returns</li><li>Helped review contracts and commercial agreements, and managed DocuSign and legal filing systems</li><li>Worked with finance and stakeholders to prepare quotations and supporting documents and to meet competing deadlines</li><li>Supported payroll, bookkeeping, HR administration and company registrations</li></ul></div></div>
+        <div class="plus">+</div>
+      </div>
+      <div class="job rv">
+        <div class="when label">2017 — 2019</div>
+        <div><h3>Apprentice Mechanical Fitter</h3><div class="org">PB Maintenance</div></div>
+        <div class="sum-wrap"><div class="sum">Mechanical fitting apprenticeship in an industrial maintenance environment.</div>
+          <div class="more"><ul><li>Performed preventive maintenance, replaced worn components, and supported repairs and overhauls</li><li>Diagnosed mechanical faults and helped troubleshoot equipment</li><li>Read technical drawings, schematics and equipment manuals, and worked to OHSA standards</li></ul></div></div>
+        <div class="plus">+</div>
+      </div>
+    </div>
+    <div class="vol rv">
+      <div class="label">Volunteering</div>
+      <div class="vol-row"><span class="label yr">2025 — Now</span><div><h4>Digital Content Coordinator (volunteer) · 3C South Coast</h4><p>Remote. Presentations and communication materials with Canva and AI tools, organised digital assets, and work with stakeholders to deadlines.</p></div></div>
+    </div>
+  
+    <div class="edu edu-in" id="education">
+      <div class="edu-grid">
+        <div>
+          <h3 class="sub rv">Education</h3>
         <div class="q rv"><div><h4>Occupational Diploma in Software Engineering</h4><p>WeThinkCode_</p></div><span class="yr">In progress</span></div>
         <div class="q rv"><div><h4>Entry Certificate in Business Analysis (ECBA™)</h4><p>International Institute of Business Analysis (IIBA)</p></div><span class="yr">Enrolled</span></div>
         <div class="q rv"><div><h4>Certificate in Full Stack Development</h4><p>FNB App Academy</p></div><span class="yr">2025</span></div>
         <div class="q rv"><div><h4>Higher Certificate in Law <span class="pill">Distinction</span></h4><p>University of South Africa (UNISA)</p></div><span class="yr">2021</span></div>
         <div class="q rv"><div><h4>Bachelor of Laws (LLB)</h4><p>University of South Africa (UNISA)</p></div><span class="yr">Resuming 2027</span></div>
         <div class="q rv"><div><h4>National Certificate in Mechanical Engineering: Fitting and Machining</h4><p>Umfolozi TVET College</p></div><span class="yr">2018</span></div>
-        <div class="q rv"><div><h4>National Senior Certificate</h4><p>Eshowe High School</p></div><span class="yr">2014</span></div>
-      </div>
-      <div>
-        <h3 class="sub rv">Certifications</h3>
-        <div class="q rv"><div><h4>Introduction to Cybersecurity</h4><p>Cisco Networking Academy</p></div><span class="yr">2026</span></div>
-        <div class="q rv"><div><h4>Intro to Programming (ITP)</h4><p>Code Your Future</p></div><span class="yr">2026</span></div>
-        <div class="q rv"><div><h4>Advanced English Proficiency (CEFR C1)</h4><p>Duolingo English Test</p></div><span class="yr"></span></div>
-        <div class="q rv"><div><h4>Diploma in Social Media Strategy</h4><p>Alison</p></div><span class="yr"></span></div>
-        <div class="q rv"><div><h4>TEFL Certificate</h4><p>Teaching English as a Foreign Language</p></div><span class="yr"></span></div>
+        </div>
+        <div>
+          <h3 class="sub rv">Certifications</h3>
+          <p class="certs rv">Introduction to Cybersecurity, Cisco (2026) · Intro to Programming, Code Your Future (2026) · Advanced English, CEFR C1 · Social Media Strategy, Alison · TEFL</p>
+        </div>
       </div>
     </div>
-  </div>
+</div>
 </section>
 
-<!-- ================= FOUNDATION ================= -->
-<section class="fdn" id="foundation">
-  <div class="wrap fdn-grid">
-    <figure class="fdn-logo rv"><img src="images/foundation-logo.webp" alt="Asanda Gwala-Dunn Foundation for Girls logo"></figure>
-    <div class="fdn-text">
-      <div class="label rv">№ 009 — Giving back</div>
-      <h2 class="rv">The Foundation <em>for Girls</em></h2>
-      <p class="rv">In 2018 I started giving sanitary towels to girls in rural eShowe, KwaZulu-Natal. It was a simple idea. A girl shouldn't miss school because of her period.</p>
-      <p class="rv">Loving people has to be practical, or it doesn't count.</p>
-      <div class="facts rv">
-        <div><b>2018</b><span>Founded</span></div>
-        <div><b>eShowe</b><span>Rural KwaZulu-Natal</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= OFFCLOCK ================= -->
-<section class="jump" aria-label="Skydiving">
-  <img data-speed="0.15" src="images/skydive.webp" alt="Asanda smiling mid-air during a tandem skydive">
-  <div class="over">
-    <div class="wrap">
-      <div class="label rv" style="color:#f3dcc3">№ 010 — Off the clock</div>
-      <span class="script rv">yes, I jumped</span>
-      <h2 class="rv">Fear is just <em>information.</em></h2>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:110px">
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat rv"><b data-count="75">0</b><h4>Days of 75 Hard</h4><p>No missed days. No restarts.</p></div>
-      <div class="stat rv"><b><span data-count="25">0</span><small>kg</small></b><h4>Lost</h4><p>Not a diet. A different way of living.</p></div>
-      <div class="stat rv"><b data-count="3">0</b><h4>Sons</h4><p>The reason for all of it.</p></div>
-      <div class="stat rv"><b><span data-count="4.3" data-dec="1">0</span><small>★</small></b><h4>Airbnb rating</h4><p>Hospitality is a skill too.</p></div>
-    </div>
-
-    <div class="herb">
-      <div>
-        <span class="script rv">after hours</span>
-        <h2 class="rv">Why should coffee have <em>all the fun?</em></h2>
-        <p class="lead rv">When the laptop closes, I run Healing Botanicals, my passion project. Botanical blends for people who'd like tea to be a ritual, not a remedy.</p>
-      </div>
-      <figure class="specimen rv" id="specimen">
-        <svg viewBox="0 0 400 210" aria-hidden="true">
-          <path d="M200 205 C198 160 204 120 196 80 C190 50 200 25 212 8"/>
-          <path class="leaf" d="M199 150 C170 140 150 118 140 92 C168 98 190 118 199 150Z"/>
-          <path class="leaf" d="M201 128 C228 120 250 98 258 72 C232 80 210 100 201 128Z"/>
-          <path class="leaf" d="M197 98 C176 88 164 68 160 46 C182 54 194 74 197 98Z"/>
-          <path class="leaf" d="M199 74 C218 66 230 48 232 28 C214 36 202 52 199 74Z"/>
-          <path d="M120 205 L280 205"/>
-        </svg>
-        <img class="hb-logo" src="images/healing-botanicals.webp" alt="Healing Botanicals">
-        <figcaption class="hb-tag">Botanicals that elevate your lifestyle.</figcaption>
-      </figure>
-    </div>
-
-    <div class="loves">
-      <div class="img rv clip"><img data-speed="-0.06" src="images/portrait-lionshead.webp" alt="Asanda at the summit beacon on Lion's Head above Cape Town"></div>
-      <div>
-        <span class="script rv">what keeps me steady</span>
-        <h2 class="rv">Mind, body, <em>faith.</em></h2>
-        <ul>
-          <li class="rv"><span class="label">01</span><div><h4>Mountains</h4><p>Lion's Head before sunrise. It's the quietest my mind gets.</p></div></li>
-          <li class="rv"><span class="label">02</span><div><h4>Running</h4><p>Slowly. It still counts.</p></div></li>
-          <li class="rv"><span class="label">03</span><div><h4>Faith</h4><p>I try to model Christ in how I treat people. Kindness without conditions.</p></div></li>
-          <li class="rv"><span class="label">04</span><div><h4>Neuroplasticity</h4><p>The brain can change. So can a person. I'm evidence.</p></div></li>
-          <li class="rv"><span class="label">05</span><div><h4>History</h4><p>I'm reading my way through South Africa's past, to understand the country I build for.</p></div></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= WRITING ================= -->
-<section class="writing" id="writing">
-  <div class="wrap wr-grid">
-    <div>
-      <div class="label num rv">№ 011 — Writing</div>
-      <span class="script rv" style="margin-top:18px">on Substack</span>
-      <h2 class="rv">I write to <em>notice things.</em></h2>
-      <p class="rv" style="margin-top:22px;color:var(--ink-soft);max-width:30em">Cities. People. The borders we don't see until we cross them.</p>
-      <div class="posts">
-        <a class="post rv" href="https://asanda554413.substack.com/p/somewhere-between-cape-town-and-ekapa" target="_blank" rel="noopener">
-          <span class="label">Aug 2026</span>
-          <div><h3>Somewhere Between Cape Town and eKapa</h3><p>One city. Different realities. And the uncomfortable privilege of being able to move between them.</p></div>
-          <span class="arr">→</span>
-        </a>
-        <a class="post rv" href="https://asanda554413.substack.com/" target="_blank" rel="noopener">
-          <span class="label">Archive</span>
-          <div><h3>Read more on Substack</h3><p>Essays and observations.</p></div>
-          <span class="arr">→</span>
-        </a>
-      </div>
-    </div>
-    <div class="wr-img rv clip"><img data-speed="-0.06" src="images/hike-descent.webp" alt="Asanda sitting on a mountain trail above the ocean near Cape Town"><span class="cap label">Chapman's Peak · Cape Town</span></div>
-  </div>
-</section>
-
-<!-- ================= NOTE ================= -->
-<section class="note" id="note" aria-labelledby="note-h">
-  <div class="wrap">
-    <div class="inner">
-      <div class="label rv">A note on something that matters</div>
-      <h2 class="rv" id="note-h">I am a survivor of <em>gender-based violence.</em></h2>
-      <p class="rv">I share this not because it defines me, but because silence should not be the price of moving forward.</p>
-      <p class="rv">Gender-based violence affects people in every community. Survivors deserve to be heard, supported and treated with dignity.</p>
-      <p class="rv">If you or someone you know needs help, please reach out.</p>
-      <div class="help-box rv">
-        <div><span class="label">South Africa · GBV Command Centre</span><a href="tel:0800428428">0800 428 428</a><small>24-hour helpline</small></div>
-        <div><span class="label">Free "Please Call Me"</span><a href="tel:*120*7867%23">*120*7867#</a><small>A counsellor will call you back</small></div>
-      </div>
-      <p class="src rv">Numbers as listed by South African government services.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= MOTHER ================= -->
-<section class="mother">
-  <div class="wrap">
-    <span class="script rv">and finally</span>
-    <h2 class="rv">Everything above is a title. <em>Mom is the one that matters.</em></h2>
-    <p class="lead rv">Three boys. They've watched me lose things and rebuild them. I hope that's what they remember.</p>
-    <div class="hearts rv"><i></i><i></i><i></i></div>
-  </div>
-</section>
 <!-- ================= CONTACT ================= -->
 <footer id="contact">
   <div class="wrap">
-    <div class="label" style="color:#bfb3a5">№ 012 — Contact</div>
+    <div class="label" style="color:#bfb3a5">№ 007 — Contact</div>
     <span class="script">let's talk</span>
     <h2>Looking for an analyst who speaks <em>business and code?</em></h2>
     <div class="links">
@@ -1146,6 +925,7 @@
       <a href="https://github.com/asandagwala" target="_blank" rel="noopener">GitHub <span>↗</span></a>
       <a href="https://asanda554413.substack.com/" target="_blank" rel="noopener">Substack <span>↗</span></a>
       <a href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" download>Download CV <span>↓</span></a>
+      <a href="outside.html">Outside work <span>→</span></a>
     </div>
     <div class="fine"><span class="label">© <span id="yr"></span> Asanda Dunn</span><span class="label">Cape Town, South Africa</span></div>
   </div>
