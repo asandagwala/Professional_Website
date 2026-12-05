@@ -491,6 +491,27 @@
   .fdn .facts span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#d4af5f}
   @media(max-width:900px){.fdn-grid{grid-template-columns:1fr;gap:50px}}
 
+
+  /* ========== v5: hero plate ========== */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:0;right:0;bottom:0;width:36%;background:var(--sand);z-index:0}
+  .hero > .wrap{position:relative;z-index:1}
+  .hero .marquee{position:relative;z-index:1;background:var(--cream)}
+  .plate{margin:0;justify-self:end;width:min(440px,100%);margin-right:4%}
+  .plate-img{height:min(calc(100svh - 270px),600px);aspect-ratio:4/5;overflow:hidden;background:var(--sand-deep);box-shadow:0 40px 70px -45px rgba(40,25,15,.55)}
+  .plate-img img{width:100%;height:112%;object-fit:cover;object-position:center 25%;will-change:transform}
+  .plate figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px;color:#3e3227}
+  .plate figcaption .label{font-size:10px;color:#3e3227}
+  .plate .cap-name{font-family:var(--display);font-style:italic;font-size:19px}
+  .plate{opacity:0;transform:translateY(24px);animation:plateIn 1.2s .35s cubic-bezier(.2,.7,.1,1) forwards}
+  @keyframes plateIn{to{opacity:1;transform:none}}
+  @media(max-width:900px){
+    .hero::before{width:100%;top:auto;height:46%}
+    .plate{justify-self:start;margin:0;width:min(360px,86vw)}
+    .plate-img{height:auto}
+  }
+  @media (prefers-reduced-motion:reduce){.plate{opacity:1;transform:none;animation:none}}
+
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -544,16 +565,10 @@
         <a class="btn line" href="#translate">See how I work</a>
       </div>
     </div>
-    <div class="hero-art">
-      <div class="paper"></div>
-      <div class="panel"></div>
-      <div class="arch"><img data-speed="-0.08" src="images/asanda.webp" alt="Portrait of Asanda Dunn"></div>
-      <div class="badge" aria-hidden="true">
-        <svg viewBox="0 0 140 140"><defs><path id="circ" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
-          <text font-family="Jost" font-size="9.5" letter-spacing="2" fill="#24211d"><textPath href="#circ" textLength="322" lengthAdjust="spacing">BUSINESS ANALYST ✦ SOFTWARE ENGINEER ✦ </textPath></text></svg>
-        <span class="c">A</span>
-      </div>
-    </div>
+    <figure class="plate">
+      <div class="plate-img"><img data-speed="-0.06" src="images/asanda.webp" alt="Portrait of Asanda Dunn"></div>
+      <figcaption><span class="label">Plate I</span><span class="cap-name">Asanda Dunn, Cape Town</span><span class="label">2026</span></figcaption>
+    </figure>
   </div>
 
   <div class="marquee" aria-hidden="true">
