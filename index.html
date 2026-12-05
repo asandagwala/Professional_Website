@@ -392,7 +392,7 @@
 
   /* ========== v3: voice + translator + lexicon ========== */
   .hero .between{font-family:var(--display);font-style:italic;font-size:clamp(26px,2.6vw,36px);color:var(--sand-deep);margin-top:18px}
-  .hero p.lead{margin-top:22px}
+  .hero p.lead{margin-top:34px;max-width:30em}
   .translate{background:var(--paper)}
   .tr-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
   .tr-small{color:var(--ink-soft);margin-top:18px}
@@ -452,7 +452,7 @@
   .mast nav{gap:32px}
   .mast nav a{white-space:nowrap}
   @media(max-width:1180px){.mast nav{gap:20px}.mast nav a{font-size:11px;letter-spacing:.16em}}
-  .hero{padding:0;min-height:calc(100svh - 118px);display:flex;flex-direction:column;justify-content:center}
+  .hero{padding:0;min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:center}
   .hero .wrap{grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-top:28px;padding-bottom:36px}
   .hero-text{padding-bottom:0}
   .hero h1{font-size:clamp(46px,5.2vw,82px);line-height:1}
@@ -498,7 +498,7 @@
   .hero > .wrap{position:relative;z-index:1}
   .hero .marquee{position:relative;z-index:1;background:var(--cream)}
   .plate{margin:0;justify-self:end;width:min(440px,100%);margin-right:4%}
-  .plate-img{height:min(calc(100svh - 270px),600px);aspect-ratio:4/5;overflow:hidden;background:var(--sand-deep);box-shadow:0 40px 70px -45px rgba(40,25,15,.55)}
+  .plate-img{height:min(calc(100svh - 230px),620px);aspect-ratio:4/5;overflow:hidden;background:var(--sand-deep);box-shadow:0 40px 70px -45px rgba(40,25,15,.55)}
   .plate-img img{width:100%;height:112%;object-fit:cover;object-position:center 25%;will-change:transform}
   .plate figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px;color:#3e3227}
   .plate figcaption .label{font-size:10px;color:#3e3227}
@@ -618,11 +618,6 @@
         <a href="#contact">Contact</a>
       </nav>
     </div>
-    <div class="row2">
-      <span class="label">Folio / Vol. I / 2026</span>
-      <span class="mid">Open to business analysis &amp; software roles</span>
-      <span class="label r">Cape Town · 33.92° S · <span id="clock">--:--</span> SAST</span>
-    </div>
   </div>
 </header>
 
@@ -630,13 +625,10 @@
 <div class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
-      <div class="label num rv">№ 001 — Introduction</div>
-      <span class="script">hello, I'm Asanda</span>
       <h1>
         <span class="line"><span>I speak business.</span></span>
         <span class="line"><span>I speak <em>code.</em></span></span>
       </h1>
-      <p class="between rv">The work is in between.</p>
       <p class="lead rv">I'm an IT business analyst and software engineer in Cape Town. Eight years in workshops, law firms and my own businesses taught me how organisations actually run. Software taught me how to build for them.</p>
       <div class="cta rv">
         <a class="btn fill" href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" download>Download CV ↓</a>
@@ -645,7 +637,6 @@
     </div>
     <figure class="plate">
       <div class="plate-img"><img data-speed="-0.06" src="images/asanda.webp" alt="Portrait of Asanda Dunn"></div>
-      <figcaption><span class="label">Plate I</span><span class="cap-name">Asanda Dunn, Cape Town</span><span class="label">2026</span></figcaption>
     </figure>
   </div>
 
@@ -661,7 +652,7 @@
 <section id="translate" class="translate">
   <div class="wrap tr-grid">
     <div>
-      <div class="label num rv">№ 002 — How I work</div>
+      <div class="label num rv">How I work</div>
       <h2 class="rv" style="margin:16px 0 26px">Every project starts with a sentence <em>someone said in a meeting.</em></h2>
       <p class="lead rv">Somebody has to turn that sentence into something a developer can build and a tester can check.</p>
       <p class="rv tr-small">That's the job. I've sat on both sides of the table. I've been the business owner who couldn't explain what she needed, and the engineer who needed it explained. This is the translation, one step at a time.</p>
@@ -689,7 +680,7 @@
   <div class="story-sticky">
     <div class="story-head">
       <div class="wrap">
-        <div><div class="label">№ 003 — A working vocabulary</div></div>
+        <div><div class="label">A working vocabulary</div></div>
         <span class="script">scroll on</span>
       </div>
     </div>
@@ -762,7 +753,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="label num rv">№ 004 — Selected work</div>
+        <div class="label num rv">Selected work</div>
         <h2 class="rv" style="margin-top:16px">Built <em>for here.</em></h2>
       </div>
       <p class="rv">I build software for problems I know well: tender paperwork, cross-border payments and family history.</p>
@@ -853,7 +844,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="label num rv">№ 005 — Experience</div>
+        <div class="label num rv">Experience</div>
         <h2 class="rv" style="margin-top:16px">Professional <em>experience.</em></h2>
       </div>
       <p class="rv">Four roles. Four industries. One habit: learn how the system works, then make it work better.</p>
@@ -916,7 +907,7 @@
 <!-- ================= CONTACT ================= -->
 <footer id="contact">
   <div class="wrap">
-    <div class="label" style="color:#bfb3a5">№ 007 — Contact</div>
+    <div class="label" style="color:#bfb3a5">Contact</div>
     <span class="script">let's talk</span>
     <h2>Looking for an analyst who speaks <em>business and code?</em></h2>
     <div class="links">
@@ -940,7 +931,7 @@
   // live Cape Town clock
   const clock = $('#clock');
   const tick = () => clock.textContent = new Date().toLocaleTimeString('en-ZA',{hour:'2-digit',minute:'2-digit',timeZone:'Africa/Johannesburg'});
-  tick(); setInterval(tick, 15000);
+  if (clock) { tick(); setInterval(tick, 15000); }
 
   // rotating word
   const words = ['builder','engineer','founder','mother','problem-solver','listener'];
