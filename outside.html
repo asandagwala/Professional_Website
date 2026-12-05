@@ -592,6 +592,14 @@
   .oplate figcaption .label{font-size:10px;color:#3e3227}
   .oplate .cap-name{font-family:var(--display);font-style:italic;font-size:19px}
   @media(max-width:900px){.oplate{justify-self:start;width:min(340px,82vw);margin-left:24px}.oplate::before{top:-20px;left:-20px}}
+  .out-text{padding:110px 0 120px}
+  .out-text .wrap{max-width:760px}
+  .out-text p.lead{color:var(--ink-soft);margin-bottom:22px}
+  .out-text p.lead a{color:var(--ink);border-bottom:1px solid var(--sand)}
+  .out-text .marks{display:flex;gap:40px;align-items:center;margin-top:40px}
+  .out-text .marks img{height:56px;width:auto;mix-blend-mode:multiply;opacity:.85}
+  #outside.jump{height:calc(100svh - 118px);min-height:520px}
+  #outside.jump .over{bottom:56px}
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -629,18 +637,22 @@
 </header>
 
 <!-- ================= OUTSIDE ================= -->
-<section id="outside" style="padding-top:190px">
-  <div class="wrap outside">
-    <figure class="oplate rv">
-      <div class="oplate-img"><img data-speed="0.06" src="images/skydive.webp" alt="Asanda smiling mid-air during a tandem skydive"></div>
-      <figcaption><span class="label">Plate II</span><span class="cap-name">In free fall</span><span class="label">Off the clock</span></figcaption>
-    </figure>
-    <div>
-      <div class="label num rv">Outside work</div>
-      <h2 class="rv" style="margin-top:16px">Same person. <em>Different hours.</em></h2>
-      <p class="lead rv">Since 2018, my foundation has given sanitary towels to girls in rural eShowe, so they don't miss school. After hours I run Healing Botanicals, a small tea brand for people who'd like tea to be a ritual, not a remedy, and I <a href="https://asanda554413.substack.com/" target="_blank" rel="noopener">write on Substack</a> about cities, people and the borders we don't see. I've done 75 Hard, lost 25 kg and jumped out of a plane, mostly to prove that people can change.</p>
-      <div class="marks rv"><img src="images/foundation-logo.webp" alt="Asanda Gwala-Dunn Foundation for Girls"><img src="images/healing-botanicals.webp" alt="Healing Botanicals"></div>
+<section class="jump" id="outside" aria-label="Skydiving">
+  <img data-speed="0.15" src="images/skydive.webp" alt="Asanda smiling mid-air during a tandem skydive">
+  <div class="over">
+    <div class="wrap">
+      <span class="script rv">yes, I jumped</span>
+      <h2 class="rv">Who I am <em>outside work.</em></h2>
     </div>
+  </div>
+</section>
+
+<section class="out-text">
+  <div class="wrap">
+    <p class="lead rv">In 2018, I started a foundation that gives sanitary towels to girls in rural eShowe, so that they don't miss school because of their periods.</p>
+    <p class="lead rv">I also run Healing Botanicals, a small tea brand. I started it because I believe tea deserves the same excitement that South Africans have for coffee.</p>
+    <p class="lead rv">When I'm not working, I write on <a href="https://asanda554413.substack.com/" target="_blank" rel="noopener">Substack</a>, hike and run. I have also completed the 75 Hard challenge and, as you can see, jumped out of a plane.</p>
+    <div class="marks rv"><img src="images/foundation-logo.webp" alt="Asanda Gwala-Dunn Foundation for Girls"><img src="images/healing-botanicals.webp" alt="Healing Botanicals"></div>
   </div>
 </section>
 
