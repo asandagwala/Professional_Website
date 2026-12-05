@@ -584,6 +584,14 @@
   .note-line p b{font-weight:500;color:var(--ink)}
   .note-line a{color:var(--ink);border-bottom:1px solid var(--sand-deep);white-space:nowrap}
 
+  .oplate{position:relative;margin:0;width:min(420px,100%);justify-self:center}
+  .oplate::before{content:"";position:absolute;z-index:-1;top:-34px;left:-34px;width:78%;height:86%;background:var(--sand);opacity:.55}
+  .oplate-img{aspect-ratio:4/5;overflow:hidden;background:var(--sand-deep);box-shadow:0 40px 70px -45px rgba(40,25,15,.55)}
+  .oplate-img img{width:100%;height:114%;object-fit:cover;object-position:center 30%;will-change:transform}
+  .oplate figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px;color:#3e3227}
+  .oplate figcaption .label{font-size:10px;color:#3e3227}
+  .oplate .cap-name{font-family:var(--display);font-style:italic;font-size:19px}
+  @media(max-width:900px){.oplate{justify-self:start;width:min(340px,82vw);margin-left:24px}.oplate::before{top:-20px;left:-20px}}
   /* ========== reveals ========== */
   .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
   .rv.in{opacity:1;transform:none}
@@ -623,7 +631,10 @@
 <!-- ================= OUTSIDE ================= -->
 <section id="outside" style="padding-top:190px">
   <div class="wrap outside">
-    <div class="ph rv clip"><img data-speed="0.08" src="images/skydive.webp" alt="Asanda smiling mid-air during a tandem skydive"></div>
+    <figure class="oplate rv">
+      <div class="oplate-img"><img data-speed="0.06" src="images/skydive.webp" alt="Asanda smiling mid-air during a tandem skydive"></div>
+      <figcaption><span class="label">Plate II</span><span class="cap-name">In free fall</span><span class="label">Off the clock</span></figcaption>
+    </figure>
     <div>
       <div class="label num rv">Outside work</div>
       <h2 class="rv" style="margin-top:16px">Same person. <em>Different hours.</em></h2>
