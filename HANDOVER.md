@@ -45,7 +45,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 - Mandla Ntuli Inc. (2019–2021): Paralegal & Bid Office Coordinator. Five municipal contracts.
 - Weld Dunn Engineering (2021–2024): founder. Transnet ports, KZN Department of Health, corrosion protection, welding, boilermaking.
 - PB Maintenance (2017–2019): apprentice mechanical fitter.
-- WeThinkCode_ (2025–): Occupational Diploma in Software Engineering.
+- WeThinkCode_ (2025–): Occupational Certificate: Software Engineer (NQF 6).
 - **Uhuru** (live prototype: https://uhuru-pi.vercel.app/): a stablecoin cross-border payments prototype (formerly called "Famba" in her codebase). She built the **whole stack**. It is on testnet, so no real money moves.
 - **Imvelaphi** (https://imvelaphi-family-tree.vercel.app/): a family archive she built for a **client** (not a personal project). She built the **whole stack**.
 - MASLink preview: https://maslink-preview.vercel.app/
