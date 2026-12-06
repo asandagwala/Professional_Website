@@ -38,6 +38,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ## Change log (newest first)
 
+- **2026-12-07** Healing Botanicals card blurb replaced with her own text, word for word ("Herbs, daily rituals, and a personal mission to get more people drinking good tea."). All three outside.html cards are now in her own words.
 - **2026-12-07** Foundation card blurb replaced with her own text, word for word ("Building the big-sister network I didn't have growing up.").
 - **2026-12-07** Writing and the outdoors card blurb replaced with her own text, word for word ("a terrible-yet-committed runner", "survived 75 Hard (eventually)").
 - **2026-12-07** outside.html heading over the skydive photo is now "Off the clock and *slightly airborne.*" (was "Who I am outside work."), under the script "yes, I jumped". It is sized to stay on two lines on the left of the photo.
