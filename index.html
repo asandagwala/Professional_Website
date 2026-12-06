@@ -556,7 +556,7 @@
   /* project cards that show a real logo instead of a drawing.
      The background matches the logo file's own cream, so its square edges disappear. */
   .card .art.logo-art{background:#f1e5d0}
-  .card .art img.logo{width:62%;height:auto}
+  .card .art .logo{width:76%;height:auto}
   #work .job{padding:24px 0;gap:30px}
   #work .job h3{font-size:27px}
   #work .sec-head{margin-bottom:40px}
@@ -826,7 +826,16 @@
       </article>
       <article class="card rv">
         <div class="art logo-art rv">
-        <img class="logo" src="images/imvelaphi-logo.webp" alt="Imvelaphi Family Archive logo">
+        <!-- Imvelaphi logo, redrawn as SVG from the client's logo so it stays sharp at any size -->
+        <svg class="logo" viewBox="0 0 390 124" role="img" aria-label="Imvelaphi Family Archive logo">
+          <!-- acacia tree: flat umbrella canopy, forked branches, trunk and a ground line -->
+          <path fill="#0b4236" d="M6 52 C 12 34, 38 27, 58 27 C 78 27, 104 34, 110 52 C 92 57, 24 57, 6 52 Z"/>
+          <path fill="none" stroke="#0b4236" stroke-width="6" stroke-linecap="round" d="M58 102 L58 76 M58 78 L40 54 M58 78 L76 54 M58 76 L58 54"/>
+          <line x1="16" y1="104" x2="100" y2="104" stroke="#6f8f86" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- name and subtitle, in the site's own fonts -->
+          <text x="132" y="70" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="60" fill="#1d1b20">Imvelaphi</text>
+          <text x="135" y="104" font-family="Jost, Arial, sans-serif" font-weight="400" font-size="16.5" letter-spacing="5.4" fill="#7c7d6a">FAMILY ARCHIVE</text>
+        </svg>
       </div>
         <div class="body">
           <h3>Imvelaphi</h3>
