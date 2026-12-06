@@ -18,7 +18,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 1. **Professional first.** It must read as a strong CV for business analysis and software roles. Earlier drafts undersold her skills and felt too personal. Lead with substance: experience, projects, skills, qualifications.
 2. **Show, don't tell.** Her life story (mechanical fitting, law, running a business, divorce, starting over in tech) should come through *indirectly*, using creative devices, not as a confession. She rejected copy that just pasted her biography onto the page.
-3. **Her voice.** She writes on Substack (https://asanda554413.substack.com/). Short, plain, declarative sentences. Contrasts ("I speak business. I speak code."). Understated about hard things. No exclamation marks. South African / British spelling (organisation, analyse, programme).
+3. **Her voice.** She writes on Substack (https://asanda554413.substack.com/profile/posts). Short, plain, declarative sentences. Contrasts ("I speak business. I speak code."). Understated about hard things. No exclamation marks. South African / British spelling (organisation, analyse, programme).
 4. **Creative layout with live movement.** An editorial "folio" aesthetic: cream, sand and rust palette, serif display type, animations on scroll.
 5. **Her core belief:** software should be built for the people who use it, not to show off developer skills. Her strength is translating between technical and non-technical people. Code Your Future (2026 ITP cohort) gave her strong feedback on exactly this.
 
@@ -38,6 +38,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ## Change log (newest first)
 
+- **2026-12-07** Fixed the moving skills strip on phones. It was stuck and stacked because the Lexicon's mobile rule (`.track{flex-direction:column;transform:none!important}`) also matched the strip's `.track`. The Lexicon rules are now scoped to `#lexicon .track`, and the strip has `flex:none;width:max-content` so iPhone browsers don't squeeze it. Substack links now go to https://asanda554413.substack.com/profile/posts (site, outside page and main CV).
 - **2026-12-07** outside.html photo heading is now her choice: script "the rest of me" over "Tea, purpose, and *a little bit of chaos.*" (replaces "yes, I jumped" / "Off the clock and slightly airborne."). Both CVs rebuilt; they show imvelaphi.site.
 - **2026-12-07** Healing Botanicals card blurb replaced with her own text, word for word ("Herbs, daily rituals, and a personal mission to get more people drinking good tea."). All three outside.html cards are now in her own words.
 - **2026-12-07** Foundation card blurb replaced with her own text, word for word ("Building the big-sister network I didn't have growing up.").
