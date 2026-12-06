@@ -38,6 +38,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ## Change log (newest first)
 
+- **2026-12-07** Foundation card blurb replaced with her own text, word for word ("Building the big-sister network I didn't have growing up.").
 - **2026-12-07** Writing and the outdoors card blurb replaced with her own text, word for word ("a terrible-yet-committed runner", "survived 75 Hard (eventually)").
 - **2026-12-07** outside.html heading over the skydive photo is now "Off the clock and *slightly airborne.*" (was "Who I am outside work."), under the script "yes, I jumped". It is sized to stay on two lines on the left of the photo.
 - **2026-12-07** outside.html: third story, "In my spare time." (`#spare-time-story`), her own text word for word, with the Lion's Head photo. It mentions running after her divorce, ADHD, 75 Hard after about five failed attempts, Substack, saunas and cold plunges, and her bookshelf, with a playful nod to the Bible ("the number one bestselling book of all time", "the renewal of my mind"). These are her choices in her own words: they override the older rules about keeping the divorce indirect and leaving faith out, but only for her own text. The writing card links down to the story.
