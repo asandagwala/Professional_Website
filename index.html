@@ -600,6 +600,7 @@
   @keyframes imgIn{from{opacity:0;scale:1.06}to{opacity:1;scale:1}}
   .hero2-marquee .marquee{margin-top:0;border-top:1px solid var(--line);height:72px;padding:0;display:flex;align-items:center}
   .hero2-marquee .marquee span{font-size:30px}
+  .job .more a{color:var(--rust);text-decoration:underline;text-underline-offset:3px}
   /* iPhone fix: Safari's engine (used by every iPhone browser) may squeeze the moving strip down to the
      screen width, which jams the words and stops the scroll. "flex:none" and "max-content" tell it
      never to shrink, so the strip stays its full length and keeps sliding. */
@@ -656,8 +657,11 @@
     <p class="between">The work is in between.</p>
     <p class="lead">Over eight years, from KwaZulu-Natal to Cape Town, I've experienced business from the operational side and technology from the development side. My background in engineering, law and entrepreneurship has taught me how organisations work, while software development has given me the tools to build for them. I understand both perspectives and know how important it is to make technology work for the people using it.</p>
     <div class="cta">
-      <a class="btn fill" href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" download>Download CV ↓</a>
-      <a class="btn line" href="#translate">See how I work</a>
+      <!-- View opens the PDF in a new tab so people can read it without saving it; Download saves a copy.
+           (The old "See how I work" button was dropped: three buttons wrapped onto the skills strip,
+           and the menu already links to How I work.) -->
+      <a class="btn fill" href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" target="_blank" rel="noopener">View CV ↗</a>
+      <a class="btn line" href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" download>Download CV ↓</a>
     </div>
   </div>
   <div class="h2-img"><img data-speed="-0.05" src="images/asanda.webp" alt="Portrait of Asanda Dunn"></div>
@@ -665,8 +669,8 @@
 <div class="hero2-marquee">
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Requirements analysis</span><span class="s">✦</span><span>User stories &amp; BDD</span><span class="s">✦</span><span>Java · Python · SQL</span><span class="s">✦</span><span>Procurement &amp; tenders</span><span class="s">✦</span><span>Compliance</span><span class="s">✦</span><span>Stakeholder communication</span><span class="s">✦</span><span>Agile delivery</span><span class="s">✦</span>
-      <span>Requirements analysis</span><span class="s">✦</span><span>User stories &amp; BDD</span><span class="s">✦</span><span>Java · Python · SQL</span><span class="s">✦</span><span>Procurement &amp; tenders</span><span class="s">✦</span><span>Compliance</span><span class="s">✦</span><span>Stakeholder communication</span><span class="s">✦</span><span>Agile delivery</span><span class="s">✦</span>
+      <span>Requirements analysis</span><span class="s">✦</span><span>User stories &amp; BDD</span><span class="s">✦</span><span>Java · Python · SQL</span><span class="s">✦</span><span>WordPress &amp; web development</span><span class="s">✦</span><span>Procurement &amp; tenders</span><span class="s">✦</span><span>Compliance</span><span class="s">✦</span><span>Stakeholder communication</span><span class="s">✦</span><span>Agile delivery</span><span class="s">✦</span>
+      <span>Requirements analysis</span><span class="s">✦</span><span>User stories &amp; BDD</span><span class="s">✦</span><span>Java · Python · SQL</span><span class="s">✦</span><span>WordPress &amp; web development</span><span class="s">✦</span><span>Procurement &amp; tenders</span><span class="s">✦</span><span>Compliance</span><span class="s">✦</span><span>Stakeholder communication</span><span class="s">✦</span><span>Agile delivery</span><span class="s">✦</span>
     </div>
   </div>
 </div>
@@ -853,9 +857,16 @@
         <div class="label num rv">Experience</div>
         <h2 class="rv" style="margin-top:16px">Professional <em>experience.</em></h2>
       </div>
-      <p class="rv">Four roles. Four industries. One habit: learn how the system works, then make it work better.</p>
+      <p class="rv">Five roles across tech, engineering and law. One habit: learn how the system works, then make it work better.</p>
     </div>
     <div class="jobs">
+      <div class="job rv">
+        <div class="when label">2024 — Now</div>
+        <div><h3>Freelance Web Developer</h3><div class="org">WordPress · Wix · Shopify · Lovable · Next.js</div></div>
+        <div class="sum-wrap"><div class="sum">I build and look after websites for small businesses and a non-profit, from the first page to the monthly updates.</div>
+          <div class="more"><ul><li>Built and maintain the WordPress website for CWG Auto, and manage the company's email on Zoho Mail, including setting up employee accounts</li><li>Built and maintain the WordPress website for <a href="https://snhealthandwellnescoaching.co.za/" target="_blank" rel="noopener">SN Health and Wellness Coaching</a></li><li>Built websites for two Richards Bay companies: Bongiwe Sokhulu Projects (construction) and PB Maintenance (engineering)</li><li>Look after the <a href="https://3csc.co.za/" target="_blank" rel="noopener">3C South Coast</a> website as a volunteer</li><li>Built <a href="https://www.imvelaphi.site/" target="_blank" rel="noopener">Imvelaphi</a>, a family archive web app, for a client</li><li>Day to day: publishing pages, managing images and documents, updating plugins and themes, backups, security, SEO and mobile checks</li></ul></div></div>
+        <div class="plus">+</div>
+      </div>
       <div class="job rv">
         <div class="when label">2026 — Now</div>
         <div><h3>Co-founder</h3><div class="org">MASLink</div></div>
@@ -887,7 +898,7 @@
     </div>
     <div class="vol rv">
       <div class="label">Volunteering</div>
-      <div class="vol-row"><span class="label yr">2025 — Now</span><div><h4>Digital Content Coordinator (volunteer) · 3C South Coast</h4><p>Remote. Presentations and communication materials with Canva and AI tools, organised digital assets, and work with stakeholders to deadlines.</p></div></div>
+      <div class="vol-row"><span class="label yr">2025 — Now</span><div><h4>Website Administrator and Digital Content Coordinator (volunteer) · 3C South Coast</h4><p>Remote. I look after the organisation's website, create presentations and communication materials with Canva and AI tools, and organise its digital assets.</p></div></div>
     </div>
   
     <div class="edu edu-in" id="education">
@@ -921,6 +932,7 @@
       <a href="mailto:asandagwala@gmail.com">Email <span>↗</span></a>
       <a href="https://github.com/asandagwala" target="_blank" rel="noopener">GitHub <span>↗</span></a>
       <a href="https://asanda554413.substack.com/profile/posts" target="_blank" rel="noopener">Substack <span>↗</span></a>
+      <a href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" target="_blank" rel="noopener">View CV <span>↗</span></a>
       <a href="cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf" download>Download CV <span>↓</span></a>
       <a href="outside.html">Outside work <span>→</span></a>
     </div>
