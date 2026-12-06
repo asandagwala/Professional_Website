@@ -553,6 +553,10 @@
   .card .go{margin-top:auto;padding-top:22px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--ink)}
   .card .go small{display:block;margin-top:6px;font-size:10px;letter-spacing:.16em;color:var(--ink-soft);font-weight:400}
   .card .art .cap{display:none}
+  /* project cards that show a real logo instead of a drawing.
+     The background matches the logo file's own cream, so its square edges disappear. */
+  .card .art.logo-art{background:#f1e5d0}
+  .card .art img.logo{width:62%;height:auto}
   #work .job{padding:24px 0;gap:30px}
   #work .job h3{font-size:27px}
   #work .sec-head{margin-bottom:40px}
@@ -821,24 +825,15 @@
         </div>
       </article>
       <article class="card rv">
-        <div class="art blush rv" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
-          <path class="branch" d="M200 330 L200 270 M200 270 L120 270 L120 200 M200 270 L280 270 L280 200"/>
-          <path class="branch g2" d="M120 200 L120 160 M120 160 L80 160 L80 110 M120 160 L160 160 L160 110"/>
-          <path class="branch g3" d="M280 200 L280 160 M280 160 L240 160 L240 110 M280 160 L320 160 L320 110 M80 110 L80 80 M160 110 L160 80 M240 110 L240 80 M320 110 L320 80"/>
-          <circle class="person me g1" cx="200" cy="335" r="12"/>
-          <circle class="person g2" cx="120" cy="200" r="10"/><circle class="person g2" cx="280" cy="200" r="10"/>
-          <circle class="person g3" cx="80" cy="110" r="8"/><circle class="person g3" cx="160" cy="110" r="8"/><circle class="person g3" cx="240" cy="110" r="8"/><circle class="person g3" cx="320" cy="110" r="8"/>
-          <circle class="person g4" cx="80" cy="74" r="6"/><circle class="person g4" cx="160" cy="74" r="6"/><circle class="person g4" cx="240" cy="74" r="6"/><circle class="person g4" cx="320" cy="74" r="6"/>
-        </svg>
-        <span class="cap label">Family history</span>
+        <div class="art logo-art rv">
+        <img class="logo" src="images/imvelaphi-logo.webp" alt="Imvelaphi Family Archive logo">
       </div>
         <div class="body">
           <h3>Imvelaphi</h3>
           <p>Imvelaphi is a private family archive that I built for a client. It keeps the family tree, <em>iziduko</em> (clan names), photos and stories in one place, so that what the elders remember is not lost.</p>
           <div class="who"><b>Full-stack developer · client project</b>I built the whole app for the client, from the family tree to the "Ask the family" assistant.</div>
           <div class="tech"><span>Next.js</span><span>Convex</span><span>AI assistant</span></div>
-          <a class="go" href="https://imvelaphi-family-tree.vercel.app/" target="_blank" rel="noopener">Explore a sample family ↗</a>
+          <a class="go" href="https://www.imvelaphi.site/" target="_blank" rel="noopener">Visit Imvelaphi ↗</a>
         </div>
       </article>
     </div>

@@ -36,6 +36,13 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 - "N3" in the mechanical qualification. It is just "National Certificate in Mechanical Engineering: Fitting and Machining".
 - Making MASLink about her. MASLink is a **brand she co-founded**. Describe the brand neutrally and give her role as "Co-founder".
 
+## Change log (newest first)
+
+- **2026-12-06** Imvelaphi card shows the client's real logo (`images/imvelaphi-logo.webp`, cropped and enlarged from a 120px file, so ask for a larger one if it looks soft). The link is now https://www.imvelaphi.site/. Uhuru and MASLink logos are coming from Asanda: use the same `.art.logo-art` + `img.logo` pattern, and set the card background to match each logo's own background colour.
+- **2026-12-06** Tailored CVs and cover letters for job applications live in `cv/applications/`. That folder is gitignored and kept off Vercel, so it stays private on her computer.
+- **2026-12-06** WeThinkCode_ qualification title corrected to "Occupational Certificate: Software Engineer (NQF 6)", as on her transcript.
+- **2026-12-05** Projects heading is "Selected projects."; accent words use a soft dusty rose (`--rose`).
+
 ## Facts to keep straight
 
 - Name: **Asanda Dunn**. The Foundation keeps its name: *Asanda Gwala-Dunn Foundation for Girls* (2018, sanitary towels for girls in rural eShowe, KZN).
@@ -47,7 +54,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 - PB Maintenance (2017–2019): apprentice mechanical fitter.
 - WeThinkCode_ (2025–): Occupational Certificate: Software Engineer (NQF 6).
 - **Uhuru** (live prototype: https://uhuru-pi.vercel.app/): a stablecoin cross-border payments prototype (formerly called "Famba" in her codebase). She built the **whole stack**. It is on testnet, so no real money moves.
-- **Imvelaphi** (https://imvelaphi-family-tree.vercel.app/): a family archive she built for a **client** (not a personal project). She built the **whole stack**.
+- **Imvelaphi** (https://www.imvelaphi.site/): a family archive she built for a **client** (not a personal project). She built the **whole stack**.
 - MASLink preview: https://maslink-preview.vercel.app/
 
 ### Placement rules
