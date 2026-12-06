@@ -597,6 +597,10 @@
   .bstory-side .oimg{aspect-ratio:4/3;overflow:hidden;margin-bottom:22px}
   .bstory-side .oimg.navy{background:#0d1430}
   .bstory-side .oimg img{width:100%;height:100%;object-fit:cover}
+  .bstory-side .oimg.paper{background:var(--paper);border:1px solid var(--line);display:grid;place-items:center}
+  .bstory-side .oimg.paper img{width:70%;height:auto;object-fit:contain}   /* a wordmark: show all of it, not cropped */
+  .bstory + .bstory{margin-top:72px}
+  .bstory-body p.closing{font-family:var(--display);font-style:italic;font-size:clamp(22px,1.8vw,27px);line-height:1.4;color:var(--rose);margin-top:30px}
   .bstory-side .label{color:var(--rust);font-size:10.5px}
   .bstory-side h2{font-size:clamp(34px,3.2vw,50px);line-height:1.08;margin-top:10px}
   .bstory-body p{font-size:18px;line-height:1.8;color:var(--ink-soft);margin-bottom:22px;max-width:34em}
@@ -664,6 +668,7 @@
         <span class="label">Passion project</span>
         <h3>Healing Botanicals</h3>
         <p>A small tea brand that I run after hours. I believe tea deserves the same excitement that South Africans have for coffee.</p>
+        <a class="olink" href="#botanicals-story">Read the story ↓</a>
       </article>
       <article class="ocard rv">
         <div class="oimg photo"><img src="images/portrait-lionshead.webp" alt="Asanda at the summit beacon on Lion's Head above Cape Town"></div>
@@ -694,6 +699,21 @@
         <p>Sanitary towels are only the start. I want the Foundation to be a safe space where girls have someone to talk to about dating and their relationships with men, and a network of women who support them.</p>
         <p>I became a teen mom at eighteen, so I talk openly with girls about safe sex. I am always looking for ways to help them avoid facing the same situation at such a young age.</p>
         <p>I also want to educate girls and women about gender-based violence and safety in relationships, so that they can recognise the warning signs and know where to find help.</p>
+      </div>
+    </article>
+
+    <article class="bstory" id="botanicals-story">
+      <div class="bstory-side rv">
+        <div class="oimg paper"><img src="images/healing-botanicals.webp" alt="Healing Botanicals logo"></div>
+        <span class="label">Healing Botanicals · passion project</span>
+        <h2>Why I started <em>Healing Botanicals.</em></h2>
+      </div>
+      <div class="bstory-body rv">
+        <p class="first">In my mid-twenties, I struggled with insulin resistance. I began looking into alternative medicine and natural ways to help reverse my condition, and along the way I lost more than 20 kilograms.</p>
+        <p>That experience grew into a passion for helping people live healthier lives. Healing Botanicals uses botanicals and herbs, natural things that are available to all of us, to support a healthy lifestyle.</p>
+        <p>Our teas are not meant to cure anything. They are meant to help people build healthy habits that can help us fight lifestyle diseases.</p>
+        <p>Most people only turn to natural remedies when they are already sick and looking for a solution. I believe wellness can be a way of life, not only a response to illness.</p>
+        <p class="closing">The leaves of the earth are for the healing of nations.</p>
       </div>
     </article>
   </div>
