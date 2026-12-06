@@ -9,28 +9,30 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:"Jost",Calibri,Arial,sans-serif;font-weight:300;font-size:9.4pt;line-height:1.42;color:#24211d}
   h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:30pt;line-height:1;letter-spacing:-.01em}
-  .role{font-size:9pt;letter-spacing:.22em;text-transform:uppercase;color:#9c7d62;margin-top:6px;font-weight:400}
+  .role{font-size:9pt;letter-spacing:.04em;text-transform:uppercase;color:#9c7d62;margin-top:6px;font-weight:400}
   .contact{margin-top:8px;font-size:9pt;color:#615850}
   .contact a{color:#24211d;text-decoration:none}
   .contact span{margin:0 6px;color:#c2a68c}
   header{padding-bottom:12px;border-bottom:1px solid #24211d;margin-bottom:12px}
-  h2{font-size:8.6pt;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#b0532c;margin:12px 0 6px}
+  h2{font-size:8.6pt;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#b0532c;margin:12px 0 6px}
   p{margin-bottom:5px}
   .item{margin-bottom:8px;break-inside:avoid}
   .head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .head b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:12.5pt}
-  .head .when{font-size:8.4pt;letter-spacing:.12em;text-transform:uppercase;color:#615850;white-space:nowrap}
+  .head .when{font-size:8.4pt;letter-spacing:.03em;text-transform:uppercase;color:#615850;white-space:nowrap}
   .org{color:#9c7d62;font-size:9.2pt;margin:1px 0 3px}
   .stack{font-style:italic;color:#615850;font-size:8.8pt;margin-bottom:2px}
   ul{padding-left:13px}
   li{margin-bottom:2px}
   li::marker{color:#b0532c}
-  .skills{display:grid;grid-template-columns:118px 1fr;gap:3px 12px}
-  .skills dt{font-weight:500;color:#24211d}
-  .skills dd{color:#3e3833}
+  .skills .row{padding-left:130px;text-indent:-130px;margin-bottom:3px}
+  .skills .k,.skills .v{display:inline;text-indent:0}
+  .skills .k{display:inline-block;width:124px;margin-right:6px;text-indent:0}
+  .skills .k{font-weight:500;color:#24211d}
+  .skills .v{color:#3e3833}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
-  .q{display:flex;justify-content:space-between;gap:10px;margin-bottom:3px;break-inside:avoid}
-  .q span:last-child{color:#615850;white-space:nowrap;font-size:8.6pt}
+  .q{margin-bottom:3px;break-inside:avoid}
+  .q .yr{color:#615850;white-space:nowrap;font-size:8.6pt}
 </style>
 </head>
 <body>
@@ -45,14 +47,14 @@
 <p>Along the way, I founded and ran a six-figure engineering business, coordinated the tender submissions behind five municipal contracts, and managed regulatory compliance for a law firm.</p>
 
 <h2>Core skills</h2>
-<dl class="skills">
-  <dt>Business analysis</dt><dd>Requirements elicitation and analysis, user stories, acceptance criteria, BDD (Given-When-Then), black-box test design, business process modelling, UML and system diagrams, documentation</dd>
-  <dt>Web development</dt><dd>WordPress, Wix, Shopify, Lovable, HTML, CSS, Zoho Mail administration, site maintenance, backups and security, SEO</dd>
-  <dt>Software engineering</dt><dd>Java, Python, JavaScript, SQL / SQLite, JDBC and the DAO pattern, REST APIs, JSON socket protocols, relational database design (ERDs), layered architecture, Next.js, Convex, semantic HTML and WCAG accessibility</dd>
-  <dt>Delivery</dt><dd>Agile (Scrum, Kanban), Waterfall, SDLC, unit and acceptance testing (JUnit), CI/CD pipelines, Docker, Git, GitHub, GitLab</dd>
-  <dt>Business operations</dt><dd>Procurement and tendering, contract administration, compliance (SARS, CIPC, CSD, FICA, Legal Practice Council), budgeting and cash flow, payroll and HR administration, risk identification</dd>
-  <dt>Tools &amp; AI</dt><dd>LlamaIndex (RAG), Gemini and Llama APIs, Figma, Miro, Notion, Make, Power Automate, QuickBooks, DocuSign, Google Workspace, Microsoft Office</dd>
-</dl>
+<div class="skills">
+  <div class="row"><div class="k">Business analysis</div><div class="v">Requirements elicitation and analysis, user stories, acceptance criteria, BDD (Given-When-Then), black-box test design, business process modelling, UML and system diagrams, documentation</div></div>
+  <div class="row"><div class="k">Web development</div><div class="v">WordPress, Wix, Shopify, Lovable, HTML, CSS, Zoho Mail administration, site maintenance, backups and security, SEO</div></div>
+  <div class="row"><div class="k">Software engineering</div><div class="v">Java, Python, JavaScript, SQL / SQLite, JDBC and the DAO pattern, REST APIs, JSON socket protocols, relational database design (ERDs), layered architecture, Next.js, Convex, semantic HTML and WCAG accessibility</div></div>
+  <div class="row"><div class="k">Delivery</div><div class="v">Agile (Scrum, Kanban), Waterfall, SDLC, unit and acceptance testing (JUnit), CI/CD pipelines, Docker, Git, GitHub, GitLab</div></div>
+  <div class="row"><div class="k">Business operations</div><div class="v">Procurement and tendering, contract administration, compliance (SARS, CIPC, CSD, FICA, Legal Practice Council), budgeting and cash flow, payroll and HR administration, risk identification</div></div>
+  <div class="row"><div class="k">Tools &amp; AI</div><div class="v">LlamaIndex (RAG), Gemini and Llama APIs, Figma, Miro, Notion, Make, Power Automate, QuickBooks, DocuSign, Google Workspace, Microsoft Office</div></div>
+</div>
 
 <h2>Experience</h2>
 <div class="item">
@@ -126,21 +128,21 @@
 </div>
 
 <h2>Education &amp; qualifications</h2>
-<div class="q"><span><b style="font-weight:500">Occupational Certificate: Software Engineer (NQF 6)</b> · WeThinkCode_</span><span>2025 — in progress</span></div>
-<div class="q"><span><b style="font-weight:500">Entry Certificate in Business Analysis (ECBA™)</b> · IIBA</span><span>Enrolled</span></div>
-<div class="q"><span><b style="font-weight:500">Certificate in Full Stack Development</b> · FNB App Academy</span><span>2025</span></div>
-<div class="q"><span><b style="font-weight:500">Higher Certificate in Law</b> (Distinction) · UNISA</span><span>2021</span></div>
-<div class="q"><span><b style="font-weight:500">Bachelor of Laws (LLB)</b> · UNISA</span><span>Resuming 2027</span></div>
-<div class="q"><span><b style="font-weight:500">National Certificate in Mechanical Engineering: Fitting and Machining</b> · Umfolozi TVET College</span><span>2018</span></div>
+<div class="q"><span><b style="font-weight:500">Occupational Certificate: Software Engineer (NQF 6)</b> · WeThinkCode_</span> <span class="yr">· 2025 — in progress</span></div>
+<div class="q"><span><b style="font-weight:500">Entry Certificate in Business Analysis (ECBA™)</b> · IIBA</span> <span class="yr">· Enrolled</span></div>
+<div class="q"><span><b style="font-weight:500">Certificate in Full Stack Development</b> · FNB App Academy</span> <span class="yr">· 2025</span></div>
+<div class="q"><span><b style="font-weight:500">Higher Certificate in Law</b> (Distinction) · UNISA</span> <span class="yr">· 2021</span></div>
+<div class="q"><span><b style="font-weight:500">Bachelor of Laws (LLB)</b> · UNISA</span> <span class="yr">· Resuming 2027</span></div>
+<div class="q"><span><b style="font-weight:500">National Certificate in Mechanical Engineering: Fitting and Machining</b> · Umfolozi TVET College</span> <span class="yr">· 2018</span></div>
 
 <div class="two">
   <div>
     <h2>Certifications</h2>
-    <div class="q"><span>Intro to Cybersecurity · Cisco NetAcad</span><span>2026</span></div>
-    <div class="q"><span>Intro to Programming · Code Your Future</span><span>2026</span></div>
-    <div class="q"><span>Advanced English (CEFR C1) · Duolingo English Test</span><span></span></div>
-    <div class="q"><span>Diploma in Social Media Strategy · Alison</span><span></span></div>
-    <div class="q"><span>TEFL Certificate</span><span></span></div>
+    <div class="q"><span>Intro to Cybersecurity · Cisco NetAcad</span> <span class="yr">· 2026</span></div>
+    <div class="q"><span>Intro to Programming · Code Your Future</span> <span class="yr">· 2026</span></div>
+    <div class="q"><span>Advanced English (CEFR C1) · Duolingo English Test</span></div>
+    <div class="q"><span>Diploma in Social Media Strategy · Alison</span></div>
+    <div class="q"><span>TEFL Certificate</span></div>
   </div>
   <div>
     <h2>Volunteering &amp; community</h2>
