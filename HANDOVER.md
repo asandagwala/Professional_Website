@@ -47,7 +47,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 - PB Maintenance (2017–2019): apprentice mechanical fitter.
 - WeThinkCode_ (2025–): Occupational Diploma in Software Engineering.
 - **Uhuru** (live prototype: https://uhuru-pi.vercel.app/): a stablecoin cross-border payments prototype (formerly called "Famba" in her codebase). She built the **whole stack**. It is on testnet, so no real money moves.
-- **Imvelaphi** (https://imvelaphi-family-tree.vercel.app/): a family archive. She built the **whole stack**.
+- **Imvelaphi** (https://imvelaphi-family-tree.vercel.app/): a family archive she built for a **client** (not a personal project). She built the **whole stack**.
 - MASLink preview: https://maslink-preview.vercel.app/
 
 ### Placement rules
