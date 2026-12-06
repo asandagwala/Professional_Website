@@ -38,7 +38,8 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ## Change log (newest first)
 
-- **2026-12-06** Imvelaphi card shows the client's logo, redrawn as an inline SVG in `index.html` (colours sampled from her 120px logo file) so it stays sharp at any size. The link is now https://www.imvelaphi.site/. Uhuru and MASLink logos are coming from Asanda: use the same `.art.logo-art` + `.logo` pattern (redraw small logos as SVG rather than stretching them), and set the card background to match each logo's own background colour.
+- **2026-12-06** All three project cards now show real logos. MASLink: the emblem from the MASLink site (`images/maslink-mark.webp`, transparent background) on a white card. Uhuru: its icon copied from the Uhuru site's own SVG code, with the name and tagline "Where money moves freely." set in type, on warm paper. Imvelaphi: redrawn SVG on cream. The old drawn pictures (checklist, payment routes, family tree) were removed from the cards.
+- **2026-12-06** Imvelaphi card shows the client's logo, redrawn as an inline SVG in `index.html` (colours sampled from her 120px logo file) so it stays sharp at any size. The link is now https://www.imvelaphi.site/.
 - **2026-12-06** Tailored CVs and cover letters for job applications live in `cv/applications/`. That folder is gitignored and kept off Vercel, so it stays private on her computer.
 - **2026-12-06** WeThinkCode_ qualification title corrected to "Occupational Certificate: Software Engineer (NQF 6)", as on her transcript.
 - **2026-12-05** Projects heading is "Selected projects."; accent words use a soft dusty rose (`--rose`).
