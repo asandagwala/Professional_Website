@@ -590,6 +590,21 @@
   .ocard p{color:var(--ink-soft);font-size:16px;line-height:1.65}
   .ocard .olink{margin-top:16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--ink)}
   @media(max-width:900px){.ocards{grid-template-columns:1fr;gap:56px;max-width:520px}}
+  /* ========== stories behind the brands ========== */
+  .bstories{padding:0 0 80px}
+  .bstory{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5vw,80px);align-items:start;border-top:1px solid var(--line);padding-top:56px;scroll-margin-top:72px}
+  .bstory-side{position:sticky;top:104px}        /* logo and heading stay in view beside a long story */
+  .bstory-side .oimg{aspect-ratio:4/3;overflow:hidden;margin-bottom:22px}
+  .bstory-side .oimg.navy{background:#0d1430}
+  .bstory-side .oimg img{width:100%;height:100%;object-fit:cover}
+  .bstory-side .label{color:var(--rust);font-size:10.5px}
+  .bstory-side h2{font-size:clamp(34px,3.2vw,50px);line-height:1.08;margin-top:10px}
+  .bstory-body p{font-size:18px;line-height:1.8;color:var(--ink-soft);margin-bottom:22px;max-width:34em}
+  .bstory-body p.first{font-family:var(--display);font-size:clamp(23px,1.9vw,28px);line-height:1.45;color:var(--ink)}
+  @media(max-width:900px){
+    .bstory{grid-template-columns:1fr;padding-top:44px}
+    .bstory-side{position:static}
+  }
   #outside.jump{height:calc(100svh - 72px);min-height:520px}
   #outside.jump .over{bottom:56px}
   /* ========== reveals ========== */
@@ -642,6 +657,7 @@
         <span class="label">Giving back · since 2018</span>
         <h3>The Foundation</h3>
         <p>I started the Asanda Gwala-Dunn Foundation for Girls to give sanitary towels to girls in rural eShowe, so that they don't miss school because of their periods.</p>
+        <a class="olink" href="#foundation-story">Read the story ↓</a>
       </article>
       <article class="ocard rv">
         <div class="oimg paper"><img src="images/healing-botanicals.webp" alt="Healing Botanicals logo"></div>
@@ -657,6 +673,29 @@
         <a class="olink" href="https://asanda554413.substack.com/" target="_blank" rel="noopener">Read my Substack ↗</a>
       </article>
     </div>
+  </div>
+</section>
+
+
+<!-- ================= STORIES ================= -->
+<!-- The longer stories behind the cards above. Each one is a .bstory row:
+     the logo and heading on the left (they stay in view while you scroll), the story on the right. -->
+<section class="bstories">
+  <div class="wrap">
+    <article class="bstory" id="foundation-story">
+      <div class="bstory-side rv">
+        <div class="oimg navy"><img src="images/foundation-logo-card.webp" alt="Asanda Gwala-Dunn Foundation for Girls logo"></div>
+        <span class="label">The Foundation · since 2018</span>
+        <h2>Why I started <em>the Foundation.</em></h2>
+      </div>
+      <div class="bstory-body rv">
+        <p class="first">I lost my mom when I was twelve. Losing her left me feeling alone at the age when a young girl needs her mother most. I went through puberty by myself, and I was too embarrassed to ask anyone for sanitary towels or toiletries.</p>
+        <p>I started the Asanda Gwala-Dunn Foundation for Girls in 2018 so that no girl has to feel the way I did. We give sanitary towels to girls in rural eShowe, KwaZulu-Natal, so that they do not miss school because of their periods.</p>
+        <p>Sanitary towels are only the start. I want the Foundation to be a safe space where girls have someone to talk to about dating and their relationships with men, and a network of women who support them.</p>
+        <p>I became a teen mom at eighteen, so I talk openly with girls about safe sex. I am always looking for ways to help them avoid facing the same situation at such a young age.</p>
+        <p>I also want to educate girls and women about gender-based violence and safety in relationships, so that they can recognise the warning signs and know where to find help.</p>
+      </div>
+    </article>
   </div>
 </section>
 
