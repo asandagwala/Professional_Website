@@ -38,6 +38,7 @@ A personal website for **Asanda Dunn**, an IT business analyst and software engi
 
 ## Change log (newest first)
 
+- **2026-12-07** Added her certificate "GenAI Course for Professionals", WeThinkCode_ (completed 2 November 2026), first in the certificate lists on the website, the main CV and the NSI CV. The certificate itself is not published.
 - **2026-12-07** CVs made ATS-friendly (checked by extracting the PDF text with `pdftotext`, which is roughly what an ATS reads). Main CV: letter-spacing on the capitals cut from up to .24em to .03–.06em, because wide spacing split words ("B U SINESS A NA LY ST"); skills rows now put each label on the same line as its list (hanging indent, not a grid column); education and certificate years now follow the name on the same line. NSI CV (private): headings now say "Website administration experience" and "Web development experience" so ATS systems spot the experience sections. Both still two pages. To check again: `pdftotext cv/Asanda-Dunn-IT-Business-Analyst-CV.pdf -`.
 - **2026-12-07** Main CV contact line: Substack removed at her request and replaced with the website, asanda-dunn.vercel.app. Substack stays on the website itself. The NSI CV never had it.
 - **2026-12-07** "View CV ↗" added beside every "Download CV ↓" (home hero, both footers). View opens the PDF in a new tab so the browser shows it; Download keeps the `download` attribute. The hero's "See how I work" button was removed because three buttons wrapped onto the skills strip on narrower screens; the menu still links to How I work.
